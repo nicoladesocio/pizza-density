@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pizza-density.nicola-desocio.workers.dev/sitemap.xml

@@ -1,0 +1,527 @@
+[
+  {
+    "id": "osm:R54392",
+    "name": "Ludwigsvorstadt-Isarvorstadt",
+    "fullName": "2. Ludwigsvorstadt-Isarvorstadt",
+    "externalIds": {
+      "osm": "R54392",
+      "wikipediaNr": 2
+    },
+    "centroid": [
+      48.13064,
+      11.56324
+    ],
+    "stats": {
+      "population": 50048,
+      "areaKm2": 4.4,
+      "placeCount": 27,
+      "densityPerKm2": 6.14,
+      "per1000Residents": 0.54
+    },
+    "rank": 1
+  },
+  {
+    "id": "osm:R56388",
+    "name": "Maxvorstadt",
+    "fullName": "3. Maxvorstadt",
+    "externalIds": {
+      "osm": "R56388",
+      "wikipediaNr": 3
+    },
+    "centroid": [
+      48.14877,
+      11.56794
+    ],
+    "stats": {
+      "population": 52501,
+      "areaKm2": 4.3,
+      "placeCount": 26,
+      "densityPerKm2": 6.05,
+      "per1000Residents": 0.5
+    },
+    "rank": 2
+  },
+  {
+    "id": "osm:R54390",
+    "name": "Schwanthalerhöhe",
+    "fullName": "8. Schwanthalerhöhe",
+    "externalIds": {
+      "osm": "R54390",
+      "wikipediaNr": 8
+    },
+    "centroid": [
+      48.13539,
+      11.53823
+    ],
+    "stats": {
+      "population": 29456,
+      "areaKm2": 2.1,
+      "placeCount": 11,
+      "densityPerKm2": 5.24,
+      "per1000Residents": 0.37
+    },
+    "rank": 3
+  },
+  {
+    "id": "osm:R56393",
+    "name": "Au-Haidhausen",
+    "fullName": "5. Au-Haidhausen",
+    "externalIds": {
+      "osm": "R56393",
+      "wikipediaNr": 5
+    },
+    "centroid": [
+      48.13224,
+      11.59347
+    ],
+    "stats": {
+      "population": 64122,
+      "areaKm2": 4.2,
+      "placeCount": 18,
+      "densityPerKm2": 4.29,
+      "per1000Residents": 0.28
+    },
+    "rank": 4
+  },
+  {
+    "id": "osm:R56391",
+    "name": "Altstadt-Lehel",
+    "fullName": "1. Altstadt-Lehel",
+    "externalIds": {
+      "osm": "R56391",
+      "wikipediaNr": 1
+    },
+    "centroid": [
+      48.14138,
+      11.58517
+    ],
+    "stats": {
+      "population": 20606,
+      "areaKm2": 3.1,
+      "placeCount": 11,
+      "densityPerKm2": 3.55,
+      "per1000Residents": 0.53
+    },
+    "rank": 5
+  },
+  {
+    "id": "osm:R54393",
+    "name": "Sendling",
+    "fullName": "6. Sendling",
+    "externalIds": {
+      "osm": "R54393",
+      "wikipediaNr": 6
+    },
+    "centroid": [
+      48.11466,
+      11.5481
+    ],
+    "stats": {
+      "population": 41334,
+      "areaKm2": 3.9,
+      "placeCount": 12,
+      "densityPerKm2": 3.08,
+      "per1000Residents": 0.29
+    },
+    "rank": 6
+  },
+  {
+    "id": "osm:R56389",
+    "name": "Schwabing-West",
+    "fullName": "4. Schwabing-West",
+    "externalIds": {
+      "osm": "R56389",
+      "wikipediaNr": 4
+    },
+    "centroid": [
+      48.16672,
+      11.56909
+    ],
+    "stats": {
+      "population": 69484,
+      "areaKm2": 4.3,
+      "placeCount": 12,
+      "densityPerKm2": 2.79,
+      "per1000Residents": 0.17
+    },
+    "rank": 7
+  },
+  {
+    "id": "osm:R54388",
+    "name": "Laim",
+    "fullName": "25. Laim",
+    "externalIds": {
+      "osm": "R54388",
+      "wikipediaNr": 25
+    },
+    "centroid": [
+      48.13768,
+      11.50907
+    ],
+    "stats": {
+      "population": 57515,
+      "areaKm2": 5.2,
+      "placeCount": 11,
+      "densityPerKm2": 2.12,
+      "per1000Residents": 0.19
+    },
+    "rank": 8
+  },
+  {
+    "id": "osm:R2313918",
+    "name": "Obergiesing-Fasangarten",
+    "fullName": "17. Obergiesing-Fasangarten",
+    "externalIds": {
+      "osm": "R2313918",
+      "wikipediaNr": 17
+    },
+    "centroid": [
+      48.10348,
+      11.59291
+    ],
+    "stats": {
+      "population": 54500,
+      "areaKm2": 5.7,
+      "placeCount": 12,
+      "densityPerKm2": 2.11,
+      "per1000Residents": 0.22
+    },
+    "rank": 9
+  },
+  {
+    "id": "osm:R56395",
+    "name": "Untergiesing-Harlaching",
+    "fullName": "18. Untergiesing-Harlaching",
+    "externalIds": {
+      "osm": "R56395",
+      "wikipediaNr": 18
+    },
+    "centroid": [
+      48.09595,
+      11.55869
+    ],
+    "stats": {
+      "population": 54227,
+      "areaKm2": 8,
+      "placeCount": 15,
+      "densityPerKm2": 1.88,
+      "per1000Residents": 0.28
+    },
+    "rank": 10
+  },
+  {
+    "id": "osm:R56394",
+    "name": "Berg am Laim",
+    "fullName": "14. Berg am Laim",
+    "externalIds": {
+      "osm": "R56394",
+      "wikipediaNr": 14
+    },
+    "centroid": [
+      48.12804,
+      11.631
+    ],
+    "stats": {
+      "population": 47185,
+      "areaKm2": 6.3,
+      "placeCount": 9,
+      "densityPerKm2": 1.43,
+      "per1000Residents": 0.19
+    },
+    "rank": 11
+  },
+  {
+    "id": "osm:R56390",
+    "name": "Schwabing-Freimann",
+    "fullName": "12. Schwabing-Freimann",
+    "externalIds": {
+      "osm": "R56390",
+      "wikipediaNr": 12
+    },
+    "centroid": [
+      48.19365,
+      11.61076
+    ],
+    "stats": {
+      "population": 76809,
+      "areaKm2": 25.5,
+      "placeCount": 29,
+      "densityPerKm2": 1.14,
+      "per1000Residents": 0.38
+    },
+    "rank": 12
+  },
+  {
+    "id": "osm:R54387",
+    "name": "Neuhausen-Nymphenburg",
+    "fullName": "9. Neuhausen-Nymphenburg",
+    "externalIds": {
+      "osm": "R54387",
+      "wikipediaNr": 9
+    },
+    "centroid": [
+      48.15745,
+      11.51696
+    ],
+    "stats": {
+      "population": 102527,
+      "areaKm2": 12.8,
+      "placeCount": 14,
+      "densityPerKm2": 1.09,
+      "per1000Residents": 0.14
+    },
+    "rank": 13
+  },
+  {
+    "id": "osm:R56387",
+    "name": "Milbertshofen-Am Hart",
+    "fullName": "11. Milbertshofen-Am Hart",
+    "externalIds": {
+      "osm": "R56387",
+      "wikipediaNr": 11
+    },
+    "centroid": [
+      48.19186,
+      11.56573
+    ],
+    "stats": {
+      "population": 77500,
+      "areaKm2": 13.3,
+      "placeCount": 14,
+      "densityPerKm2": 1.05,
+      "per1000Residents": 0.18
+    },
+    "rank": 14
+  },
+  {
+    "id": "osm:R54375",
+    "name": "Sendling-Westpark",
+    "fullName": "7. Sendling-Westpark",
+    "externalIds": {
+      "osm": "R54375",
+      "wikipediaNr": 7
+    },
+    "centroid": [
+      48.11475,
+      11.52197
+    ],
+    "stats": {
+      "population": 62640,
+      "areaKm2": 7.8,
+      "placeCount": 8,
+      "densityPerKm2": 1.03,
+      "per1000Residents": 0.13
+    },
+    "rank": 15
+  },
+  {
+    "id": "osm:R54385",
+    "name": "Moosach",
+    "fullName": "10. Moosach",
+    "externalIds": {
+      "osm": "R54385",
+      "wikipediaNr": 10
+    },
+    "centroid": [
+      48.18207,
+      11.50552
+    ],
+    "stats": {
+      "population": 56150,
+      "areaKm2": 11,
+      "placeCount": 10,
+      "densityPerKm2": 0.91,
+      "per1000Residents": 0.18
+    },
+    "rank": 16
+  },
+  {
+    "id": "osm:R54373",
+    "name": "Thalkirchen-Obersendling- Forstenried-Fürstenried-Solln",
+    "fullName": "19. Thalkirchen-Obersendling- Forstenried-Fürstenried-Solln",
+    "externalIds": {
+      "osm": "R54373",
+      "wikipediaNr": 19
+    },
+    "centroid": [
+      48.09046,
+      11.51894
+    ],
+    "stats": {
+      "population": 104237,
+      "areaKm2": 17.6,
+      "placeCount": 16,
+      "densityPerKm2": 0.91,
+      "per1000Residents": 0.15
+    },
+    "rank": 17
+  },
+  {
+    "id": "osm:R56397",
+    "name": "Ramersdorf-Perlach",
+    "fullName": "16. Ramersdorf-Perlach",
+    "externalIds": {
+      "osm": "R56397",
+      "wikipediaNr": 16
+    },
+    "centroid": [
+      48.09819,
+      11.64532
+    ],
+    "stats": {
+      "population": 121271,
+      "areaKm2": 19.7,
+      "placeCount": 16,
+      "densityPerKm2": 0.81,
+      "per1000Residents": 0.13
+    },
+    "rank": 18
+  },
+  {
+    "id": "osm:R52747",
+    "name": "Trudering-Riem",
+    "fullName": "15. Trudering-Riem",
+    "externalIds": {
+      "osm": "R52747",
+      "wikipediaNr": 15
+    },
+    "centroid": [
+      48.12393,
+      11.6852
+    ],
+    "stats": {
+      "population": 77154,
+      "areaKm2": 22.3,
+      "placeCount": 13,
+      "densityPerKm2": 0.58,
+      "per1000Residents": 0.17
+    },
+    "rank": 19
+  },
+  {
+    "id": "osm:R56392",
+    "name": "Bogenhausen",
+    "fullName": "13. Bogenhausen",
+    "externalIds": {
+      "osm": "R56392",
+      "wikipediaNr": 13
+    },
+    "centroid": [
+      48.15761,
+      11.64391
+    ],
+    "stats": {
+      "population": 95540,
+      "areaKm2": 23.5,
+      "placeCount": 12,
+      "densityPerKm2": 0.51,
+      "per1000Residents": 0.13
+    },
+    "rank": 20
+  },
+  {
+    "id": "osm:R54379",
+    "name": "Pasing-Obermenzing",
+    "fullName": "21. Pasing-Obermenzing",
+    "externalIds": {
+      "osm": "R54379",
+      "wikipediaNr": 21
+    },
+    "centroid": [
+      48.15372,
+      11.46277
+    ],
+    "stats": {
+      "population": 81783,
+      "areaKm2": 16.4,
+      "placeCount": 8,
+      "densityPerKm2": 0.49,
+      "per1000Residents": 0.1
+    },
+    "rank": 21
+  },
+  {
+    "id": "osm:R54383",
+    "name": "Allach-Untermenzing",
+    "fullName": "23. Allach-Untermenzing",
+    "externalIds": {
+      "osm": "R54383",
+      "wikipediaNr": 23
+    },
+    "centroid": [
+      48.19209,
+      11.46377
+    ],
+    "stats": {
+      "population": 36238,
+      "areaKm2": 15.3,
+      "placeCount": 7,
+      "densityPerKm2": 0.46,
+      "per1000Residents": 0.19
+    },
+    "rank": 22
+  },
+  {
+    "id": "osm:R54384",
+    "name": "Feldmoching-Hasenbergl",
+    "fullName": "24. Feldmoching-Hasenbergl",
+    "externalIds": {
+      "osm": "R54384",
+      "wikipediaNr": 24
+    },
+    "centroid": [
+      48.22141,
+      11.51571
+    ],
+    "stats": {
+      "population": 64586,
+      "areaKm2": 28.7,
+      "placeCount": 12,
+      "densityPerKm2": 0.42,
+      "per1000Residents": 0.19
+    },
+    "rank": 23
+  },
+  {
+    "id": "osm:R54376",
+    "name": "Hadern",
+    "fullName": "20. Hadern",
+    "externalIds": {
+      "osm": "R54376",
+      "wikipediaNr": 20
+    },
+    "centroid": [
+      48.11376,
+      11.47871
+    ],
+    "stats": {
+      "population": 51809,
+      "areaKm2": 9.2,
+      "placeCount": 3,
+      "densityPerKm2": 0.33,
+      "per1000Residents": 0.06
+    },
+    "rank": 24
+  },
+  {
+    "id": "osm:R54382",
+    "name": "Aubing-Lochhausen-Langwied-Freiham",
+    "fullName": "22. Aubing-Lochhausen-Langwied-Freiham",
+    "externalIds": {
+      "osm": "R54382",
+      "wikipediaNr": 22
+    },
+    "centroid": [
+      48.16773,
+      11.40672
+    ],
+    "stats": {
+      "population": 63207,
+      "areaKm2": 33.8,
+      "placeCount": 8,
+      "densityPerKm2": 0.24,
+      "per1000Residents": 0.13
+    },
+    "rank": 25
+  }
+]

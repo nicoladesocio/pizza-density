@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- pizza slice -->
+    <path android:fillColor="#FFB703" android:pathData="M54,26 L78,80 Q54,90 30,80 Z" />
+    <path android:fillColor="#D62828" android:pathData="M30,80 Q54,90 78,80 L75.5,74 Q54,83 32.5,74 Z" />
+    <path android:fillColor="#D62828" android:pathData="M50,48 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#D62828" android:pathData="M60,62 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#D62828" android:pathData="M46,66 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+</vector>

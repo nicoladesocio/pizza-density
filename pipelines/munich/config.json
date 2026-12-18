@@ -1,0 +1,8 @@
+{
+  "bbox": { "south": 48.03, "west": 11.28, "north": 48.32, "east": 11.82 },
+  "prefer_levels": ["9"],
+  "aliases": [
+    { "wanted": "aubing-lochhausen-langwied-freiham", "osm": "aubing-lochhausen-langwied" }
+  ],
+  "keep_relations": [62428]
+}

@@ -1,0 +1,13 @@
+{
+  "_comment": "Places OSM forgot to tag as pizza (amenity yes, cuisine no, name without 'pizza'). Matched by OSM id: if a node is recreated, re-add it. Also: deny-list for false positives.",
+  "include": [
+    { "osm": "node/10572452932", "note": "Napoli Rush — pizza delivery near Hackerbrücke, cuisine unmapped" },
+    { "osm": "node/387808785",  "note": "60 Seconds to Napoli (Berg am Laim branch), cuisine unmapped" },
+    { "osm": "node/403755415",  "note": "60 Secondi — pizza e pasta, cuisine=italian only" },
+    { "osm": "node/929181227",  "note": "Napoli Slice (East side) — pizza slices, cuisine unmapped" },
+    { "osm": "node/13410302701","note": "Ciao Napoli (Isarvorstadt) — pizzeria, cuisine unmapped" }
+  ],
+  "exclude": [
+    { "osm": "node/14059077692", "note": "Pasta Bloc Napoli Edition — noodles, matched name pattern only" }
+  ]
+}

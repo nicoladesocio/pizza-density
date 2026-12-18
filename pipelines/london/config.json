@@ -1,0 +1,8 @@
+{
+  "bbox": { "south": 51.23, "west": -0.56, "north": 51.73, "east": 0.4 },
+  "strip_prefixes": ["london borough of", "royal borough of", "metropolitan borough of"],
+  "prefer_levels": ["8"],
+  "aliases": [
+    { "wanted": "westminster", "osm": "city of westminster" }
+  ]
+}

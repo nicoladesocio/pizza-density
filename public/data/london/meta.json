@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "slug": "london",
+  "name": "London",
+  "updatedAt": "2026-12-17T17:43:52.039Z",
+  "startedAt": "2026-12-17T17:42:17.943Z",
+  "sources": [
+    {
+      "name": "OpenStreetMap — Geofabrik England extract (unknown)",
+      "url": "https://download.geofabrik.de/europe/united-kingdom/england/",
+      "what": "borough boundaries + pizzerias (processed offline with pyosmium)"
+    },
+    {
+      "name": "Nomis (ONS 2021 Census)",
+      "url": "https://www.nomisweb.co.uk",
+      "what": "borough populations"
+    }
+  ],
+  "primaryMetric": "stats.densityPerKm2"
+}

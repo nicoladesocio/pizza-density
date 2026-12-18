@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>London Pizza Density — neighborhood rankings</title>
+<style>
+  :root { --red: #d62828; --dark: #14100e; --cream: #fff8ef; --orange: #fb8500; --yellow: #ffb703; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--dark); color: var(--cream); }
+  a { color: inherit; text-decoration: none; }
+  nav { display: flex; align-items: center; gap: 18px; padding: 14px 24px; border-bottom: 1px solid #2a231d; }
+  nav .logo { font-weight: 800; font-size: 1.05rem; }
+  nav .back { color: #b8a794; font-size: .9rem; }
+  nav .back:hover { color: var(--cream); }
+  header.page { text-align: center; padding: 50px 20px 30px; }
+  header.page h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 900; letter-spacing: -1px;
+    background: linear-gradient(90deg, var(--yellow), var(--orange), var(--red)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  header.page p { color: #b8a794; margin-top: 10px; }
+  .stats { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 26px; }
+  .stat-box { background: #1c1713; border: 1px solid rgba(255,255,255,.07); border-radius: 14px; padding: 16px 26px; text-align: center; }
+  .stat-box .n { font-size: 1.7rem; font-weight: 900; color: var(--orange); }
+  .stat-box .l { font-size: .78rem; color: #9a8a78; text-transform: uppercase; letter-spacing: 1px; margin-top: 2px; }
+  main { max-width: 1060px; margin: 0 auto; padding: 30px 20px 70px; display: grid; grid-template-columns: 1fr 340px; gap: 26px; }
+  @media (max-width: 860px) { main { grid-template-columns: 1fr; } }
+  .map-box { border-radius: 18px; overflow: hidden; border: 1px solid rgba(255,255,255,.08); position: relative; min-height: 480px; background: #1c1713; }
+  #map { height: 480px; }
+  /* dark-mode trick: invert plain OSM tiles to match the theme (keyless, CARTO-free) */
+  .leaflet-layer, .leaflet-control-zoom, .leaflet-control-attribution {
+    filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(90%);
+  }
+  .leaflet-tooltip, .leaflet-popup-content-wrapper { filter: none; }
+  .hood-tip { background: rgba(20,16,14,.92); color: var(--cream); border: 1px solid #4a3f33;
+    border-radius: 8px; font-weight: 700; font-size: .8rem; padding: 4px 10px; }
+  .hood-tip::before { display: none; }
+  .pin-tip { background: rgba(20,16,14,.95); color: #ffd9a0; border: 1px solid #d62828;
+    border-radius: 8px; font-weight: 700; font-size: .8rem; padding: 4px 10px; }
+  .pin-tip::before { border-top-color: #d62828; }
+  .pizza-pop .leaflet-popup-content-wrapper { background: #1c1713; color: var(--cream);
+    border: 1px solid #4a3f33; border-radius: 10px; }
+  .pizza-pop .leaflet-popup-content { font-size: .88rem; line-height: 1.5; }
+  .pizza-pop .leaflet-popup-content a { color: #ffb703; font-weight: 700; text-decoration: underline; }
+  .pizza-pop .leaflet-popup-tip { background: #1c1713; }
+  .legend { position: absolute; bottom: 12px; left: 12px; z-index: 500; background: rgba(20,16,14,.88); border-radius: 10px; padding: 10px 14px; font-size: .8rem; }
+  .legend .grad { width: 160px; height: 10px; border-radius: 5px; margin: 6px 0 2px;
+    background: linear-gradient(90deg, hsl(40,90%,65%), hsl(20,90%,55%), hsl(0,90%,45%)); }
+  .legend .ends { display: flex; justify-content: space-between; color: #9a8a78; font-size: .72rem; }
+  .podium { display: flex; gap: 10px; margin-bottom: 18px; }
+  .pod { flex: 1; background: #1c1713; border: 1px solid rgba(255,255,255,.07); border-radius: 14px; padding: 14px 10px; text-align: center; }
+  .pod .medal { font-size: 1.6rem; }
+  .pod .name { font-weight: 800; font-size: .92rem; margin: 4px 0 2px; }
+  .pod .score { color: var(--orange); font-weight: 700; font-size: .85rem; }
+  .pod.first { border-color: var(--yellow); box-shadow: 0 0 24px rgba(255,183,3,.15); }
+  .rank-list { display: flex; flex-direction: column; gap: 8px; }
+  .row { display: flex; align-items: center; gap: 12px; background: #1c1713; border: 1px solid rgba(255,255,255,.06);
+    border-radius: 12px; padding: 11px 14px; cursor: pointer; transition: background .12s; }
+  .row:hover { background: #26201a; }
+  .row.active { background: #33291d; border-color: var(--yellow); }
+  .row .pos { width: 30px; text-align: center; font-weight: 800; color: #9a8a78; }
+  .row .info { flex: 1; min-width: 0; }
+  .row .info .n { font-weight: 700; font-size: .95rem; }
+  .row .info .d { font-size: .78rem; color: #9a8a78; }
+  .row .bar { width: 110px; height: 8px; background: #2a231d; border-radius: 4px; overflow: hidden; }
+  .row .bar div { height: 100%; border-radius: 4px; }
+  .row .val { width: 58px; text-align: right; font-weight: 800; font-size: .88rem; color: var(--orange); }
+  .note { color: #7a6c5d; font-size: .8rem; margin-top: 16px; line-height: 1.5; }
+  footer { text-align: center; padding: 30px 20px; color: #7a6c5d; font-size: .85rem; border-top: 1px solid #2a231d; }
+</style>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="index.html">🍕 Pizza Density</a>
+  <a class="back" href="index.html">← all cities</a>
+</nav>
+
+<header class="page">
+  <h1>London 🇬🇧</h1>
+  <p>Every borough ranked by pizza per km². Updated December 2026 · OpenStreetMap data</p>
+  <div class="stats">
+    <div class="stat-box"><div class="n" id="s-places">…</div><div class="l">Pizza places</div></div>
+    <div class="stat-box"><div class="n" id="s-boroughs">…</div><div class="l">Boroughs ranked</div></div>
+    <div class="stat-box"><div class="n" id="s-top">…</div><div class="l">Top score /km²</div></div>
+    <div class="stat-box"><div class="n" id="s-pop">…</div><div class="l">People fed</div></div>
+  </div>
+</header>
+
+<main>
+  <div>
+    <div class="podium" id="podium"></div>
+    <div class="map-box">
+      <div id="map"></div>
+      <div class="legend">
+        <b>Pizza density</b>
+        <div class="grad"></div>
+        <div class="ends"><span>0 /km²</span><span>12+ /km²</span></div>
+      </div>
+    </div>
+    <p class="note">Click a borough on the map or in the list to zoom. Boundary data © OpenStreetMap contributors (ODbL). Scores count places tagged as pizza within official borough boundaries, divided by area.</p>
+  </div>
+  <div>
+    <div class="rank-list" id="ranks"></div>
+  </div>
+</main>
+
+<footer>Data: OpenStreetMap · Built for the love of pizza · <a href="index.html" style="text-decoration:underline">Pizza Density</a></footer>
+
+<script>
+const map = L.map('map', { zoomControl: false }).setView([51.49, -0.08], 11);
+L.control.zoom({ position: 'topright' }).addTo(map);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  attribution: '&copy; OpenStreetMap contributors'
+}).addTo(map);
+
+const listEl = document.getElementById('ranks');
+const color = (s, max) => `hsl(${40 - Math.min(s / max, 1) * 40}, 90%, ${65 - Math.min(s / max, 1) * 20}%)`;
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+
+Promise.all([
+  fetch('data/london/areas.json').then(r => r.json()),
+  fetch('data/london/areas.geojson').then(r => r.json()),
+  fetch('data/london/places.json').then(r => r.json())
+]).then(([areas, geo, places]) => {
+  const density = a => a.stats.densityPerKm2;
+  const max = density(areas[0]);
+  const totalPlaces = areas.reduce((s, a) => s + a.stats.placeCount, 0);
+  const totalPop = areas.reduce((s, a) => s + (a.stats.population || 0), 0);
+  const byId = new Map(areas.map(a => [a.id, a]));
+
+  document.getElementById('s-places').textContent = totalPlaces.toLocaleString();
+  document.getElementById('s-boroughs').textContent = areas.filter(a => a.rank).length;
+  document.getElementById('s-top').textContent = max.toFixed(1);
+  document.getElementById('s-pop').textContent = (totalPop / 1e6).toFixed(1) + 'M';
+
+  const podium = areas.slice(0, 3);
+  const medalOf = ['🥇', '🥈', '🥉'];
+  document.getElementById('podium').innerHTML = [1, 0, 2].map(displaySlot => {
+    const a = podium[displaySlot];
+    return `<div class="pod${displaySlot === 0 ? ' first' : ''}"><div class="medal">${medalOf[displaySlot]}</div>
+      <div class="name">${a.name}</div><div class="score">${density(a).toFixed(1)} /km² · ${a.stats.placeCount} 🍕</div></div>`;
+  }).join('');
+
+  let activeLayer = null;
+  const baseStyle = f => ({
+    color: '#8a7a66', weight: 1, fillColor: color(f.properties.densityPerKm2, max), fillOpacity: 0.2
+  });
+  const highlightStyle = f => ({
+    color: '#ffb703', weight: 3, fillColor: color(f.properties.densityPerKm2, max), fillOpacity: 0.45
+  });
+  function setActive(layer) {
+    if (activeLayer === layer) return;
+    if (activeLayer) geoLayer.resetStyle(activeLayer);
+    activeLayer = layer;
+    layer.setStyle(highlightStyle(layer.feature));
+    layer.bringToFront();
+    document.querySelectorAll('.row').forEach(el => el.classList.remove('active'));
+    const row = document.getElementById('row-' + layer.feature.properties.id);
+    if (row) row.classList.add('active');
+  }
+
+  const polyById = new Map();
+  const geoLayer = L.geoJSON(geo, {
+    style: baseStyle,
+    onEachFeature: (f, layer) => {
+      const a = byId.get(f.properties.id);
+      if (!a || !a.rank) return;
+      polyById.set(a.id, layer);
+      layer.bindPopup(`<b>${a.fullName}</b><br>🍕 ${density(a).toFixed(1)} places/km²<br>
+        ${a.stats.placeCount} pizzerias in ${a.stats.areaKm2} km² · pop ${a.stats.population.toLocaleString()}<br>
+        ${a.stats.per1000Residents.toFixed(2)} per 1,000 residents<br><b>Rank #${a.rank}</b>`);
+      layer.bindTooltip(`#${a.rank} ${a.name}`, { sticky: true, className: 'hood-tip' });
+      layer.on('click', e => { L.DomEvent.stopPropagation(e); setActive(layer); });
+      layer.on('mouseover', () => { if (activeLayer !== layer) layer.setStyle({ fillOpacity: 0.34, weight: 2 }); });
+      layer.on('mouseout', () => { if (activeLayer !== layer) geoLayer.resetStyle(layer); });
+    }
+  }).addTo(map);
+
+  areas.filter(a => a.rank).forEach(a => {
+    const c = color(density(a), max);
+    const row = document.createElement('div');
+    row.className = 'row';
+    row.id = 'row-' + a.id;
+    row.innerHTML = `
+      <div class="pos">${a.rank}</div>
+      <div class="info"><div class="n">${a.name}</div><div class="d">${a.stats.placeCount} places · ${a.stats.areaKm2} km² · ${a.stats.per1000Residents.toFixed(2)} per 1k</div></div>
+      <div class="bar"><div style="width:${Math.round(density(a) / max * 100)}%;background:${c}"></div></div>
+      <div class="val">${density(a).toFixed(1)}</div>`;
+    row.addEventListener('click', () => {
+      const poly = polyById.get(a.id);
+      if (poly) { setActive(poly); map.flyToBounds(poly.getBounds().pad(0.35)); poly.openPopup(); }
+      row.scrollIntoView({ block: 'nearest' });
+    });
+    listEl.appendChild(row);
+  });
+
+  map.fitBounds(geoLayer.getBounds().pad(0.05));
+
+  map.createPane('pins').style.zIndex = 450;
+  places.forEach(p => {
+    const areaName = p.areaId ? (byId.get(p.areaId)?.name || '') : '';
+    const pin = L.circleMarker([p.lat, p.lon], {
+      pane: 'pins', radius: 3, stroke: false,
+      fillColor: '#e63946', fillOpacity: 0.6
+    }).addTo(map);
+    pin.bindTooltip(p.name, { direction: 'top', offset: [0, -4], className: 'pin-tip' });
+    pin.on('mouseover', () => pin.setStyle({ fillOpacity: 1, radius: 5 }));
+    pin.on('mouseout', () => pin.setStyle({ fillOpacity: 0.6, radius: 3 }));
+    const gmaps = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name + (areaName ? ' ' + areaName : '') + ' London ' + p.lat + ',' + p.lon)}`;
+    pin.bindPopup(
+      `<b>${esc(p.name)}</b>${areaName ? '<br><span style="color:#9a8a78">' + esc(areaName) + '</span>' : ''}<br>
+       <a href="${gmaps}" target="_blank" rel="noopener">🗺️ Open in Google Maps</a>`,
+      { className: 'pizza-pop' }
+    );
+    pin.on('click', e => { L.DomEvent.stopPropagation(e); pin.openPopup(); });
+  });
+
+  map.on('click', () => {
+    if (activeLayer) { geoLayer.resetStyle(activeLayer); activeLayer = null; }
+    document.querySelectorAll('.row').forEach(el => el.classList.remove('active'));
+  });
+}).catch(err => {
+  listEl.innerHTML = `<div class="empty">Could not load data: ${err.message}. Run npm run refresh.</div>`;
+});
+</script>
+</body>
+</html>

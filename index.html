@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pizza Density — Which neighborhood deserves the slice?</title>
+<meta name="description" content="Pizza Density ranks city neighborhoods by pizza per square kilometre. Data-driven, free, slightly obsessive." />
+<style>
+  :root {
+    --red: #d62828; --dark: #14100e; --cream: #fff8ef; --orange: #fb8500; --yellow: #ffb703;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--dark); color: var(--cream); }
+  a { color: inherit; text-decoration: none; }
+
+  .hero {
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    text-align: center; padding: 30px 20px 24px; position: relative; overflow: hidden;
+    background: radial-gradient(ellipse at 20% 10%, #3a1510 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 90%, #402008 0%, transparent 50%), var(--dark);
+  }
+  .hero .slice { font-size: 3.2rem; animation: float 4s ease-in-out infinite; }
+  @keyframes float { 0%,100% { transform: translateY(0) rotate(-8deg); } 50% { transform: translateY(-14px) rotate(6deg); } }
+  .hero h1 { font-size: clamp(2.4rem, 6vw, 4rem); font-weight: 900; letter-spacing: -2px; margin: 10px 0 8px;
+    background: linear-gradient(90deg, var(--yellow), var(--orange), var(--red)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero p.tag { font-size: clamp(1rem, 2.2vw, 1.25rem); color: #d9c9b8; max-width: 760px; }
+  .hero .cta { margin-top: 34px; display: inline-block; background: var(--red); color: white; font-weight: 700;
+    padding: 15px 34px; border-radius: 999px; font-size: 1.1rem; transition: transform .15s, box-shadow .15s;
+    box-shadow: 0 8px 30px rgba(214,40,40,.4); }
+  .hero .cta:hover { transform: translateY(-3px) scale(1.03); box-shadow: 0 12px 40px rgba(214,40,40,.55); }
+  @media (max-width: 768px) {
+    .hero { padding: 20px 14px 16px; }
+    .hero .slice { font-size: 2.3rem; }
+    .hero h1 { margin: 8px 0 6px; letter-spacing: -1px; }
+    .hero p.tag { font-size: .95rem; line-height: 1.45; }
+    .hero-map-wrap { margin-top: 18px; padding: 0 14px; }
+    #worldmap { height: clamp(210px, 30vh, 300px); }
+    .map-legend { gap: 12px; margin-top: 9px; font-size: .76rem; flex-wrap: wrap; justify-content: flex-start; }
+  }
+  .ticker { background: var(--red); color: white; padding: 10px 0; overflow: hidden; white-space: nowrap; font-weight: 600; }
+  .ticker span { display: inline-block; animation: scroll 25s linear infinite; padding-right: 40px; }
+  @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  section { max-width: 1060px; margin: 0 auto; padding: 70px 20px; }
+  h2.section { font-size: 2rem; font-weight: 800; margin-bottom: 8px; }
+  p.sub { color: #b8a794; margin-bottom: 34px; }
+
+  .cities { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 22px; }
+  .city-card { border-radius: 18px; padding: 26px; position: relative; overflow: hidden; cursor: pointer;
+    transition: transform .18s, box-shadow .18s; border: 1px solid rgba(255,255,255,.08); }
+  .city-card:hover { transform: translateY(-6px); box-shadow: 0 16px 40px rgba(0,0,0,.5); }
+  .city-card.live { background: linear-gradient(135deg, #2a1e3f, #14100e); }
+  .city-card.soon { background: #1c1713; opacity: .75; }
+  .city-card .flag { font-size: 2.4rem; }
+  .city-card h3 { font-size: 1.5rem; margin: 10px 0 4px; }
+  .city-card .stat { color: #b8a794; font-size: .92rem; }
+  .badge { position: absolute; top: 16px; right: 16px; font-size: .72rem; font-weight: 800; letter-spacing: 1px;
+    padding: 5px 12px; border-radius: 999px; text-transform: uppercase; }
+  .badge.live { background: var(--orange); color: #1a1200; }
+  .badge.soon { background: #3a332c; color: #cbb; }
+
+  .how { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px; }
+  .step { background: #1c1713; border: 1px solid rgba(255,255,255,.07); border-radius: 16px; padding: 24px; }
+  .step .num { font-size: 2rem; font-weight: 900; color: var(--orange); }
+  .step h3 { margin: 8px 0 6px; font-size: 1.1rem; }
+  .step p { color: #b8a794; font-size: .92rem; line-height: 1.5; }
+
+  footer { text-align: center; padding: 40px 20px; color: #7a6c5d; font-size: .85rem; border-top: 1px solid #2a231d; }
+
+  /* world map */
+  .hero-map-wrap { width: 100%; max-width: 1340px; margin: 26px auto 0; padding: 0 28px; text-align: left; }
+  .hero-map-wrap .map-legend { padding: 4px 2px 0; }
+  #worldmap { height: clamp(320px, 46vh, 560px); border-radius: 18px; }
+  .city-live { cursor: pointer; transition: r .15s; }
+  .leaflet-container { background: #0d0a08; font: inherit; }
+  .leaflet-layer, .leaflet-control-zoom, .leaflet-control-attribution { filter: invert(100%) hue-rotate(180deg) brightness(.9) contrast(0.9); }
+  .leaflet-tooltip, .leaflet-popup-content-wrapper, .leaflet-popup-tip { filter: none; background: #1c1713; color: var(--cream); }
+  .leaflet-tooltip { border: 1px solid #3a332c; border-radius: 8px; font-size: .82rem; }
+  .city-dot { border-radius: 50%; border: 2px solid #14100e; box-shadow: 0 0 12px rgba(251,133,0,.7); }
+  .map-legend { display: flex; gap: 22px; justify-content: center; margin-top: 12px; color: #b8a794; font-size: .88rem; }
+  .map-legend .dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 7px; vertical-align: -1px; }
+</style>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+
+<div class="hero">
+  <div class="slice">🍕</div>
+  <h1>Pizza Density</h1>
+  <p class="tag">We map every pizza place in the world's great cities and rank each neighborhood by what really matters: <b>pizza per square kilometer</b>. Because a neighborhood without pizza options is just a neighborhood with problems.</p>
+  <div class="hero-map-wrap">
+    <div id="worldmap"></div>
+    <div class="map-legend">
+      <span><span class="dot" style="background:var(--orange)"></span>Indexed &amp; ranked — click a dot to enter</span>
+      <span><span class="dot" style="background:#5a5148"></span>On deck</span>
+    </div>
+  </div>
+</div>
+
+<div class="ticker"><span>
+  🏆 City of London holds the #1 pizza density in London (7.74/km²) &nbsp;•&nbsp; 🥨 Ludwigsvorstadt-Isarvorstadt reigns in Munich (6.14/km²) &nbsp;•&nbsp; 📊 1,813 pizza places indexed across 58 districts &nbsp;•&nbsp; 🧀 “It’s not a phase, it’s data” &nbsp;•&nbsp;
+  🏆 City of London holds the #1 pizza density in London (7.74/km²) &nbsp;•&nbsp; 🥨 Ludwigsvorstadt-Isarvorstadt reigns in Munich (6.14/km²) &nbsp;•&nbsp; 📊 1,813 pizza places indexed across 58 districts &nbsp;•&nbsp; 🧀 “It’s not a phase, it’s data” &nbsp;•&nbsp;
+</span></div>
+
+<section>
+  <h2 class="section">Cities</h2>
+  <p class="sub">One city at a time, done properly. New cities every month — voted by the comments section of our last post.</p>
+  <div class="cities">
+    <a class="city-card live" href="london.html">
+      <span class="badge live">Live</span>
+      <div class="flag">🇬🇧</div>
+      <h3>London</h3>
+      <div class="stat">33 boroughs · 1,479 pizzerias · updated Dec 2026</div>
+    </a>
+    <a class="city-card live" href="munich.html">
+      <span class="badge live">Live</span>
+      <div class="flag">🇩🇪</div>
+      <h3>Munich</h3>
+      <div class="stat">25 Stadtbezirke · 334 pizzerias · updated Dec 2026</div>
+    </a>
+    <div class="city-card soon"><span class="badge soon">Soon</span><div class="flag">🇮🇹</div><h3>Rome</h3><div class="stat">The mothership. Data verified, opinions forbidden.</div></div>
+    <div class="city-card soon"><span class="badge soon">Soon</span><div class="flag">🇺🇸</div><h3>New York</h3><div class="stat">$1 slices vs. whole pies. The great debate awaits.</div></div>
+    <div class="city-card soon"><span class="badge soon">Soon</span><div class="flag">🇧🇷</div><h3>São Paulo</h3><div class="stat">Largest pizza market in the Southern Hemisphere.</div></div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section">How the score works</h2>
+  <p class="sub">No opinions. No reviewers. Just honest arithmetic.</p>
+  <div class="how">
+    <div class="step"><div class="num">1</div><h3>Count the places</h3><p>We map every pizza restaurant, pizzeria and pizza-by-the-slice spot in a city using OpenStreetMap — free, open data, no paywalls.</p></div>
+    <div class="step"><div class="num">2</div><h3>Draw the lines</h3><p>Each place is assigned to the neighborhood it lives in, using official boundary polygons. No "close enough" hand-waving.</p></div>
+    <div class="step"><div class="num">3</div><h3>Divide. Rank. Argue.</h3><p>Pizza Score = places per km². Simple, transparent, slightly unhinged. Then the internet argues about it, which is the point.</p></div>
+  </div>
+</section>
+
+<footer>
+  Made with free data (© OpenStreetMap contributors) and questionable priorities. ·
+  <a href="#" style="text-decoration:underline">API access (coming soon)</a> ·
+  <a href="#" style="text-decoration:underline">Contact</a>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+  const CITIES = [
+    { name: 'London',     ll: [51.5074, -0.1278],  live: true,  stat: '1,479 places · 33 boroughs', href: 'london.html' },
+    { name: 'Munich',     ll: [48.1351, 11.5820],  live: true,  stat: '334 places · 25 Stadtbezirke', href: 'munich.html' },
+    { name: 'Rome',       ll: [41.9028, 12.4964],  live: false },
+    { name: 'New York',   ll: [40.7128, -74.0060], live: false },
+    { name: 'São Paulo',  ll: [-23.5505, -46.6333], live: false }
+  ];
+
+  const map = L.map('worldmap', { scrollWheelZoom: false, zoomControl: true, attributionControl: true, minZoom: 2, maxZoom: 8 })
+    .setView([42, -10], 3);
+  // Android shell passes ?lat&lon at startup: start the map on the user's area instead of the world
+  const _p = new URLSearchParams(location.search), _lat = parseFloat(_p.get('lat')), _lon = parseFloat(_p.get('lon'));
+  if (isFinite(_lat) && isFinite(_lon)) {
+    map.setView([_lat, _lon], 6);
+    L.circleMarker([_lat, _lon], { radius: 7, color: '#ffffff', weight: 2, fillColor: '#4cc9f0', fillOpacity: 1 })
+      .addTo(map).bindTooltip('You are here 🍕', { direction: 'top' });
+  }
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '&copy; OpenStreetMap contributors' }).addTo(map);
+  // wheel-zoom only while the pointer is over the map, so the page still scrolls normally
+  const mapEl = document.getElementById('worldmap');
+  mapEl.addEventListener('mouseenter', () => map.scrollWheelZoom.enable());
+  mapEl.addEventListener('mouseleave', () => map.scrollWheelZoom.disable());
+
+  for (const c of CITIES) {
+    const m = L.circleMarker(c.ll, c.live
+      ? { radius: 9, className: 'city-dot city-live', color: '#14100e', weight: 2, fillColor: '#fb8500', fillOpacity: 1 }
+      : { radius: 6, color: '#8a7b6c', weight: 1.5, dashArray: '3 3', fillColor: '#5a5148', fillOpacity: .55 })
+      .addTo(map);
+    m.bindTooltip(c.live ? `🍕 View ${c.name}` : `${c.name} · soon`, { direction: 'top', offset: [0, -8], sticky: false });
+    if (c.live) {
+      m.on('mouseover', () => m.setStyle({ radius: 14, weight: 3 }));
+      m.on('mouseout',  () => m.setStyle({ radius: 9, weight: 2 }));
+      m.on('click', () => location.href = c.href);
+    }
+  }
+</script>
+</body>
+</html>

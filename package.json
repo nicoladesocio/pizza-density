@@ -1,0 +1,9 @@
+{
+  "name": "pizza-density",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "refresh": "node pipelines/runner.js",
+    "dev": "vite"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "slug": "munich",
+  "name": "Munich",
+  "updatedAt": "2026-12-17T17:44:26.924Z",
+  "startedAt": "2026-12-17T17:43:56.331Z",
+  "sources": [
+    {
+      "name": "OpenStreetMap — Geofabrik Bavaria extract (unknown)",
+      "url": "https://download.geofabrik.de/europe/germany/bayern/",
+      "what": "Stadtbezirk boundaries + pizzerias (processed offline with pyosmium)"
+    },
+    {
+      "name": "Wikipedia DE — Stadtbezirke Münchens",
+      "url": "https://de.wikipedia.org/wiki/Stadtbezirke_M%C3%BCnchens",
+      "what": "borough populations + areas"
+    }
+  ],
+  "primaryMetric": "stats.densityPerKm2"
+}

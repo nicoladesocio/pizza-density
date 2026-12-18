@@ -1,0 +1,695 @@
+[
+  {
+    "id": "E09000001",
+    "name": "City of London",
+    "fullName": "City of London",
+    "externalIds": {
+      "gss": "E09000001",
+      "osm": "R51800"
+    },
+    "centroid": [
+      51.51496,
+      -0.08997
+    ],
+    "stats": {
+      "population": 4914,
+      "areaKm2": 3.1,
+      "placeCount": 24,
+      "densityPerKm2": 7.74,
+      "per1000Residents": 4.88
+    },
+    "rank": 1
+  },
+  {
+    "id": "E09000019",
+    "name": "Islington",
+    "fullName": "London Borough of Islington",
+    "externalIds": {
+      "gss": "E09000019",
+      "osm": "R51821"
+    },
+    "centroid": [
+      51.54621,
+      -0.10898
+    ],
+    "stats": {
+      "population": 96496,
+      "areaKm2": 14.7,
+      "placeCount": 68,
+      "densityPerKm2": 4.63,
+      "per1000Residents": 0.7
+    },
+    "rank": 2
+  },
+  {
+    "id": "E09000033",
+    "name": "City of Westminster",
+    "fullName": "City of Westminster",
+    "externalIds": {
+      "gss": "E09000033",
+      "osm": "R51781"
+    },
+    "centroid": [
+      51.51822,
+      -0.16931
+    ],
+    "stats": {
+      "population": 94814,
+      "areaKm2": 21.9,
+      "placeCount": 91,
+      "densityPerKm2": 4.16,
+      "per1000Residents": 0.96
+    },
+    "rank": 3
+  },
+  {
+    "id": "E09000012",
+    "name": "Hackney",
+    "fullName": "London Borough of Hackney",
+    "externalIds": {
+      "gss": "E09000012",
+      "osm": "R51806"
+    },
+    "centroid": [
+      51.54928,
+      -0.06687
+    ],
+    "stats": {
+      "population": 106079,
+      "areaKm2": 18.9,
+      "placeCount": 73,
+      "densityPerKm2": 3.86,
+      "per1000Residents": 0.69
+    },
+    "rank": 4
+  },
+  {
+    "id": "E09000030",
+    "name": "Tower Hamlets",
+    "fullName": "London Borough of Tower Hamlets",
+    "externalIds": {
+      "gss": "E09000030",
+      "osm": "R51805"
+    },
+    "centroid": [
+      51.52543,
+      -0.04535
+    ],
+    "stats": {
+      "population": 120542,
+      "areaKm2": 21.4,
+      "placeCount": 81,
+      "densityPerKm2": 3.79,
+      "per1000Residents": 0.67
+    },
+    "rank": 5
+  },
+  {
+    "id": "E09000007",
+    "name": "Camden",
+    "fullName": "London Borough of Camden",
+    "externalIds": {
+      "gss": "E09000007",
+      "osm": "R51827"
+    },
+    "centroid": [
+      51.54146,
+      -0.14899
+    ],
+    "stats": {
+      "population": 92759,
+      "areaKm2": 21.6,
+      "placeCount": 71,
+      "densityPerKm2": 3.29,
+      "per1000Residents": 0.77
+    },
+    "rank": 6
+  },
+  {
+    "id": "E09000013",
+    "name": "Hammersmith and Fulham",
+    "fullName": "London Borough of Hammersmith and Fulham",
+    "externalIds": {
+      "gss": "E09000013",
+      "osm": "R184484"
+    },
+    "centroid": [
+      51.50562,
+      -0.23063
+    ],
+    "stats": {
+      "population": 81243,
+      "areaKm2": 17,
+      "placeCount": 46,
+      "densityPerKm2": 2.71,
+      "per1000Residents": 0.57
+    },
+    "rank": 7
+  },
+  {
+    "id": "E09000020",
+    "name": "Kensington and Chelsea",
+    "fullName": "Royal Borough of Kensington and Chelsea",
+    "externalIds": {
+      "gss": "E09000020",
+      "osm": "R51793"
+    },
+    "centroid": [
+      51.50411,
+      -0.19782
+    ],
+    "stats": {
+      "population": 66884,
+      "areaKm2": 12.3,
+      "placeCount": 31,
+      "densityPerKm2": 2.52,
+      "per1000Residents": 0.46
+    },
+    "rank": 8
+  },
+  {
+    "id": "E09000022",
+    "name": "Lambeth",
+    "fullName": "London Borough of Lambeth",
+    "externalIds": {
+      "gss": "E09000022",
+      "osm": "R184710"
+    },
+    "centroid": [
+      51.45048,
+      -0.11134
+    ],
+    "stats": {
+      "population": 134688,
+      "areaKm2": 27,
+      "placeCount": 63,
+      "densityPerKm2": 2.33,
+      "per1000Residents": 0.47
+    },
+    "rank": 9
+  },
+  {
+    "id": "E09000032",
+    "name": "Wandsworth",
+    "fullName": "London Borough of Wandsworth",
+    "externalIds": {
+      "gss": "E09000032",
+      "osm": "R51906"
+    },
+    "centroid": [
+      51.44915,
+      -0.18637
+    ],
+    "stats": {
+      "population": 137393,
+      "areaKm2": 34.9,
+      "placeCount": 69,
+      "densityPerKm2": 1.98,
+      "per1000Residents": 0.5
+    },
+    "rank": 10
+  },
+  {
+    "id": "E09000028",
+    "name": "Southwark",
+    "fullName": "London Borough of Southwark",
+    "externalIds": {
+      "gss": "E09000028",
+      "osm": "R8450265"
+    },
+    "centroid": [
+      51.46797,
+      -0.07598
+    ],
+    "stats": {
+      "population": 130818,
+      "areaKm2": 29.7,
+      "placeCount": 56,
+      "densityPerKm2": 1.89,
+      "per1000Residents": 0.43
+    },
+    "rank": 11
+  },
+  {
+    "id": "E09000025",
+    "name": "Newham",
+    "fullName": "London Borough of Newham",
+    "externalIds": {
+      "gss": "E09000025",
+      "osm": "R185505"
+    },
+    "centroid": [
+      51.5412,
+      0.03976
+    ],
+    "stats": {
+      "population": 115509,
+      "areaKm2": 38.3,
+      "placeCount": 72,
+      "densityPerKm2": 1.88,
+      "per1000Residents": 0.62
+    },
+    "rank": 12
+  },
+  {
+    "id": "E09000014",
+    "name": "Haringey",
+    "fullName": "London Borough of Haringey",
+    "externalIds": {
+      "gss": "E09000014",
+      "osm": "R51814"
+    },
+    "centroid": [
+      51.58894,
+      -0.10509
+    ],
+    "stats": {
+      "population": 105092,
+      "areaKm2": 29.4,
+      "placeCount": 46,
+      "densityPerKm2": 1.56,
+      "per1000Residents": 0.44
+    },
+    "rank": 13
+  },
+  {
+    "id": "E09000023",
+    "name": "Lewisham",
+    "fullName": "London Borough of Lewisham",
+    "externalIds": {
+      "gss": "E09000023",
+      "osm": "R184724"
+    },
+    "centroid": [
+      51.44927,
+      -0.00845
+    ],
+    "stats": {
+      "population": 122393,
+      "areaKm2": 35,
+      "placeCount": 53,
+      "densityPerKm2": 1.51,
+      "per1000Residents": 0.43
+    },
+    "rank": 14
+  },
+  {
+    "id": "E09000031",
+    "name": "Waltham Forest",
+    "fullName": "London Borough of Waltham Forest",
+    "externalIds": {
+      "gss": "E09000031",
+      "osm": "R65595"
+    },
+    "centroid": [
+      51.60128,
+      -0.00095
+    ],
+    "stats": {
+      "population": 102901,
+      "areaKm2": 38.5,
+      "placeCount": 48,
+      "densityPerKm2": 1.25,
+      "per1000Residents": 0.47
+    },
+    "rank": 15
+  },
+  {
+    "id": "E09000027",
+    "name": "Richmond upon Thames",
+    "fullName": "London Borough of Richmond upon Thames",
+    "externalIds": {
+      "gss": "E09000027",
+      "osm": "R151795"
+    },
+    "centroid": [
+      51.45039,
+      -0.31242
+    ],
+    "stats": {
+      "population": 80705,
+      "areaKm2": 58.3,
+      "placeCount": 51,
+      "densityPerKm2": 0.87,
+      "per1000Residents": 0.63
+    },
+    "rank": 16
+  },
+  {
+    "id": "E09000011",
+    "name": "Greenwich",
+    "fullName": "Royal Borough of Greenwich",
+    "externalIds": {
+      "gss": "E09000011",
+      "osm": "R51902"
+    },
+    "centroid": [
+      51.46124,
+      0.05925
+    ],
+    "stats": {
+      "population": 114054,
+      "areaKm2": 50.1,
+      "placeCount": 41,
+      "densityPerKm2": 0.82,
+      "per1000Residents": 0.36
+    },
+    "rank": 17
+  },
+  {
+    "id": "E09000009",
+    "name": "Ealing",
+    "fullName": "London Borough of Ealing",
+    "externalIds": {
+      "gss": "E09000009",
+      "osm": "R181321"
+    },
+    "centroid": [
+      51.51316,
+      -0.31391
+    ],
+    "stats": {
+      "population": 133659,
+      "areaKm2": 55.1,
+      "placeCount": 44,
+      "densityPerKm2": 0.8,
+      "per1000Residents": 0.33
+    },
+    "rank": 18
+  },
+  {
+    "id": "E09000005",
+    "name": "Brent",
+    "fullName": "London Borough of Brent",
+    "externalIds": {
+      "gss": "E09000005",
+      "osm": "R75767"
+    },
+    "centroid": [
+      51.55221,
+      -0.26162
+    ],
+    "stats": {
+      "population": 118612,
+      "areaKm2": 42.9,
+      "placeCount": 30,
+      "densityPerKm2": 0.7,
+      "per1000Residents": 0.25
+    },
+    "rank": 19
+  },
+  {
+    "id": "E09000021",
+    "name": "Kingston upon Thames",
+    "fullName": "Royal Borough of Kingston upon Thames",
+    "externalIds": {
+      "gss": "E09000021",
+      "osm": "R51909"
+    },
+    "centroid": [
+      51.38508,
+      -0.28446
+    ],
+    "stats": {
+      "population": 65626,
+      "areaKm2": 37,
+      "placeCount": 23,
+      "densityPerKm2": 0.62,
+      "per1000Residents": 0.35
+    },
+    "rank": 20
+  },
+  {
+    "id": "E09000008",
+    "name": "Croydon",
+    "fullName": "London Borough of Croydon",
+    "externalIds": {
+      "gss": "E09000008",
+      "osm": "R51907"
+    },
+    "centroid": [
+      51.36163,
+      -0.09815
+    ],
+    "stats": {
+      "population": 152946,
+      "areaKm2": 85.8,
+      "placeCount": 52,
+      "densityPerKm2": 0.61,
+      "per1000Residents": 0.34
+    },
+    "rank": 21
+  },
+  {
+    "id": "E09000015",
+    "name": "Harrow",
+    "fullName": "London Borough of Harrow",
+    "externalIds": {
+      "gss": "E09000015",
+      "osm": "R181292"
+    },
+    "centroid": [
+      51.59127,
+      -0.34179
+    ],
+    "stats": {
+      "population": 89642,
+      "areaKm2": 50.1,
+      "placeCount": 30,
+      "densityPerKm2": 0.6,
+      "per1000Residents": 0.33
+    },
+    "rank": 22
+  },
+  {
+    "id": "E09000018",
+    "name": "Hounslow",
+    "fullName": "London Borough of Hounslow",
+    "externalIds": {
+      "gss": "E09000018",
+      "osm": "R51848"
+    },
+    "centroid": [
+      51.47597,
+      -0.33755
+    ],
+    "stats": {
+      "population": 102961,
+      "areaKm2": 56.1,
+      "placeCount": 33,
+      "densityPerKm2": 0.59,
+      "per1000Residents": 0.32
+    },
+    "rank": 23
+  },
+  {
+    "id": "E09000003",
+    "name": "Barnet",
+    "fullName": "London Borough of Barnet",
+    "externalIds": {
+      "gss": "E09000003",
+      "osm": "R51831"
+    },
+    "centroid": [
+      51.60462,
+      -0.20948
+    ],
+    "stats": {
+      "population": 148917,
+      "areaKm2": 86.1,
+      "placeCount": 49,
+      "densityPerKm2": 0.57,
+      "per1000Residents": 0.33
+    },
+    "rank": 24
+  },
+  {
+    "id": "E09000029",
+    "name": "Sutton",
+    "fullName": "London Borough of Sutton",
+    "externalIds": {
+      "gss": "E09000029",
+      "osm": "R17529"
+    },
+    "centroid": [
+      51.3693,
+      -0.16973
+    ],
+    "stats": {
+      "population": 82348,
+      "areaKm2": 43.5,
+      "placeCount": 25,
+      "densityPerKm2": 0.57,
+      "per1000Residents": 0.3
+    },
+    "rank": 25
+  },
+  {
+    "id": "E09000002",
+    "name": "Barking and Dagenham",
+    "fullName": "London Borough of Barking and Dagenham",
+    "externalIds": {
+      "gss": "E09000002",
+      "osm": "R185483"
+    },
+    "centroid": [
+      51.55306,
+      0.12641
+    ],
+    "stats": {
+      "population": 73899,
+      "areaKm2": 37.5,
+      "placeCount": 21,
+      "densityPerKm2": 0.56,
+      "per1000Residents": 0.28
+    },
+    "rank": 26
+  },
+  {
+    "id": "E09000024",
+    "name": "Merton",
+    "fullName": "London Borough of Merton",
+    "externalIds": {
+      "gss": "E09000024",
+      "osm": "R51905"
+    },
+    "centroid": [
+      51.40637,
+      -0.18017
+    ],
+    "stats": {
+      "population": 81728,
+      "areaKm2": 37.3,
+      "placeCount": 20,
+      "densityPerKm2": 0.54,
+      "per1000Residents": 0.24
+    },
+    "rank": 27
+  },
+  {
+    "id": "E09000026",
+    "name": "Redbridge",
+    "fullName": "London Borough of Redbridge",
+    "externalIds": {
+      "gss": "E09000026",
+      "osm": "R65598"
+    },
+    "centroid": [
+      51.58627,
+      0.06484
+    ],
+    "stats": {
+      "population": 103713,
+      "areaKm2": 56,
+      "placeCount": 29,
+      "densityPerKm2": 0.52,
+      "per1000Residents": 0.28
+    },
+    "rank": 28
+  },
+  {
+    "id": "E09000004",
+    "name": "Bexley",
+    "fullName": "London Borough of Bexley",
+    "externalIds": {
+      "gss": "E09000004",
+      "osm": "R51903"
+    },
+    "centroid": [
+      51.45947,
+      0.12535
+    ],
+    "stats": {
+      "population": 95298,
+      "areaKm2": 63.8,
+      "placeCount": 21,
+      "densityPerKm2": 0.33,
+      "per1000Residents": 0.22
+    },
+    "rank": 29
+  },
+  {
+    "id": "E09000010",
+    "name": "Enfield",
+    "fullName": "London Borough of Enfield",
+    "externalIds": {
+      "gss": "E09000010",
+      "osm": "R51841"
+    },
+    "centroid": [
+      51.63961,
+      -0.09166
+    ],
+    "stats": {
+      "population": 120923,
+      "areaKm2": 81.6,
+      "placeCount": 27,
+      "densityPerKm2": 0.33,
+      "per1000Residents": 0.22
+    },
+    "rank": 30
+  },
+  {
+    "id": "E09000006",
+    "name": "Bromley",
+    "fullName": "London Borough of Bromley",
+    "externalIds": {
+      "gss": "E09000006",
+      "osm": "R152126"
+    },
+    "centroid": [
+      51.39471,
+      0.04247
+    ],
+    "stats": {
+      "population": 135827,
+      "areaKm2": 148.9,
+      "placeCount": 43,
+      "densityPerKm2": 0.29,
+      "per1000Residents": 0.32
+    },
+    "rank": 31
+  },
+  {
+    "id": "E09000017",
+    "name": "Hillingdon",
+    "fullName": "London Borough of Hillingdon",
+    "externalIds": {
+      "gss": "E09000017",
+      "osm": "R183779"
+    },
+    "centroid": [
+      51.5356,
+      -0.45732
+    ],
+    "stats": {
+      "population": 109225,
+      "areaKm2": 114.8,
+      "placeCount": 30,
+      "densityPerKm2": 0.26,
+      "per1000Residents": 0.27
+    },
+    "rank": 32
+  },
+  {
+    "id": "E09000016",
+    "name": "Havering",
+    "fullName": "London Borough of Havering",
+    "externalIds": {
+      "gss": "E09000016",
+      "osm": "R185478"
+    },
+    "centroid": [
+      51.56253,
+      0.21746
+    ],
+    "stats": {
+      "population": 101277,
+      "areaKm2": 113.6,
+      "placeCount": 18,
+      "densityPerKm2": 0.16,
+      "per1000Residents": 0.18
+    },
+    "rank": 33
+  }
+]

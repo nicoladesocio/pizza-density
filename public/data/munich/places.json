@@ -1,0 +1,2340 @@
+[
+  {
+    "id": "node/198212895",
+    "name": "Pizza Hut",
+    "lat": 48.17566,
+    "lon": 11.55947,
+    "areaId": "osm:R56389"
+  },
+  {
+    "id": "node/219688132",
+    "name": "Giuliano Pikke",
+    "lat": 48.14989,
+    "lon": 11.56024,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/257005663",
+    "name": "Pizza Manufaktur",
+    "lat": 48.19763,
+    "lon": 11.5837,
+    "areaId": "osm:R56387"
+  },
+  {
+    "id": "node/263886428",
+    "name": "Antica",
+    "lat": 48.12853,
+    "lon": 11.59893,
+    "areaId": "osm:R56393"
+  },
+  {
+    "id": "node/264004572",
+    "name": "Allora Pizzaservice",
+    "lat": 48.11348,
+    "lon": 11.61545,
+    "areaId": "osm:R56397"
+  },
+  {
+    "id": "node/266698148",
+    "name": "Pizzeria Vicari",
+    "lat": 48.13115,
+    "lon": 11.5966,
+    "areaId": "osm:R56393"
+  },
+  {
+    "id": "node/270507122",
+    "name": "Pizza Fabrique",
+    "lat": 48.112,
+    "lon": 11.67578,
+    "areaId": "osm:R52747"
+  },
+  {
+    "id": "node/279876590",
+    "name": "Pizza Avanti",
+    "lat": 48.12431,
+    "lon": 11.66553,
+    "areaId": "osm:R52747"
+  },
+  {
+    "id": "node/288694736",
+    "name": "Kreiller's",
+    "lat": 48.12774,
+    "lon": 11.63399,
+    "areaId": "osm:R56394"
+  },
+  {
+    "id": "node/289179131",
+    "name": "Ristorante-Pizzeria Papà Franco",
+    "lat": 48.17591,
+    "lon": 11.46571,
+    "areaId": "osm:R54383"
+  },
+  {
+    "id": "node/291642259",
+    "name": "Pepino Pizzaservice",
+    "lat": 48.14479,
+    "lon": 11.59358,
+    "areaId": "osm:R56391"
+  },
+  {
+    "id": "node/295534026",
+    "name": "Osteria dagli artisti",
+    "lat": 48.12072,
+    "lon": 11.61173,
+    "areaId": "osm:R56397"
+  },
+  {
+    "id": "node/296957927",
+    "name": "Servus",
+    "lat": 48.14074,
+    "lon": 11.68131,
+    "areaId": "osm:R52747"
+  },
+  {
+    "id": "node/303801051",
+    "name": "La Giara II",
+    "lat": 48.19682,
+    "lon": 11.54543,
+    "areaId": "osm:R54384"
+  },
+  {
+    "id": "node/305693097",
+    "name": "Risto-Pizza Ciro Borrelli",
+    "lat": 48.20701,
+    "lon": 11.5351,
+    "areaId": "osm:R54384"
+  },
+  {
+    "id": "node/307463691",
+    "name": "La Bella",
+    "lat": 48.1577,
+    "lon": 11.64223,
+    "areaId": "osm:R56392"
+  },
+  {
+    "id": "node/307463692",
+    "name": "Avaya Pizzeria und Kebap",
+    "lat": 48.15842,
+    "lon": 11.64231,
+    "areaId": "osm:R56392"
+  },
+  {
+    "id": "node/307535899",
+    "name": "Saletta Giesing",
+    "lat": 48.1151,
+    "lon": 11.56994,
+    "areaId": "osm:R56395"
+  },
+  {
+    "id": "node/313713168",
+    "name": "Ristorante Pizzeria Al Dente",
+    "lat": 48.1664,
+    "lon": 11.57927,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/315484517",
+    "name": "Pizza Burger Company",
+    "lat": 48.10864,
+    "lon": 11.59946,
+    "areaId": "osm:R56397"
+  },
+  {
+    "id": "node/315972792",
+    "name": "Echte Bärliner",
+    "lat": 48.15994,
+    "lon": 11.5854,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/317361638",
+    "name": "Sabbia Café Bar Pizza",
+    "lat": 48.10735,
+    "lon": 11.53914,
+    "areaId": "osm:R54393"
+  },
+  {
+    "id": "node/318646730",
+    "name": "Ristorante Perte",
+    "lat": 48.09765,
+    "lon": 11.58183,
+    "areaId": "osm:R56395"
+  },
+  {
+    "id": "node/318709638",
+    "name": "Mama Pizza",
+    "lat": 48.12879,
+    "lon": 11.61424,
+    "areaId": "osm:R56394"
+  },
+  {
+    "id": "node/322916653",
+    "name": "Manto's Pizza",
+    "lat": 48.12957,
+    "lon": 11.54234,
+    "areaId": "osm:R54390"
+  },
+  {
+    "id": "node/329332128",
+    "name": "Domino's",
+    "lat": 48.13388,
+    "lon": 11.5224,
+    "areaId": "osm:R54375"
+  },
+  {
+    "id": "node/331182199",
+    "name": "Discount-Pizzeria",
+    "lat": 48.09806,
+    "lon": 11.66154,
+    "areaId": "osm:R56397"
+  },
+  {
+    "id": "node/332739269",
+    "name": "Il Castagno",
+    "lat": 48.14053,
+    "lon": 11.54873,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/332790697",
+    "name": "Pizza Avanti",
+    "lat": 48.14975,
+    "lon": 11.56074,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/336129388",
+    "name": "PRIMO Pizza e Pasta",
+    "lat": 48.16188,
+    "lon": 11.59113,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/342211070",
+    "name": "Pizza Avanti",
+    "lat": 48.14052,
+    "lon": 11.51825,
+    "areaId": "osm:R54388"
+  },
+  {
+    "id": "node/343261983",
+    "name": "Call a Pizza",
+    "lat": 48.12578,
+    "lon": 11.5999,
+    "areaId": "osm:R56393"
+  },
+  {
+    "id": "node/345796251",
+    "name": "Mozzamo",
+    "lat": 48.15129,
+    "lon": 11.57273,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/347643805",
+    "name": "Mike's Pizza",
+    "lat": 48.19418,
+    "lon": 11.547,
+    "areaId": "osm:R54384"
+  },
+  {
+    "id": "node/348146578",
+    "name": "Lo Studente",
+    "lat": 48.15049,
+    "lon": 11.57565,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/355684367",
+    "name": "L’Incontro Ristorante Pizzeria",
+    "lat": 48.09963,
+    "lon": 11.53089,
+    "areaId": "osm:R54373"
+  },
+  {
+    "id": "node/369504330",
+    "name": "Hofangerstüberl",
+    "lat": 48.1122,
+    "lon": 11.62928,
+    "areaId": "osm:R56397"
+  },
+  {
+    "id": "node/371328863",
+    "name": "Trattoria Pizzeria Da Pino",
+    "lat": 48.16017,
+    "lon": 11.58208,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/387455905",
+    "name": "Ciao Napoli",
+    "lat": 48.16129,
+    "lon": 11.58852,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/387487629",
+    "name": "Pizzeria Da Noi",
+    "lat": 48.10647,
+    "lon": 11.57543,
+    "areaId": "osm:R56395"
+  },
+  {
+    "id": "node/387808785",
+    "name": "60 seconds to napoli",
+    "lat": 48.15962,
+    "lon": 11.58325,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/388183405",
+    "name": "Pizza Kebab",
+    "lat": 48.16157,
+    "lon": 11.58816,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/390928284",
+    "name": "Cafe an der Uni",
+    "lat": 48.14953,
+    "lon": 11.58117,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/403755415",
+    "name": "60 secondi",
+    "lat": 48.16222,
+    "lon": 11.58964,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/409497586",
+    "name": "Beru Pizza Bar",
+    "lat": 48.13199,
+    "lon": 11.56647,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/409497624",
+    "name": "Mixto Cucina",
+    "lat": 48.13127,
+    "lon": 11.56658,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/410577974",
+    "name": "Azko's Restaurant",
+    "lat": 48.08881,
+    "lon": 11.66818,
+    "areaId": "osm:R56397"
+  },
+  {
+    "id": "node/416342032",
+    "name": "Di Palma",
+    "lat": 48.17793,
+    "lon": 11.56766,
+    "areaId": "osm:R56387"
+  },
+  {
+    "id": "node/417672176",
+    "name": "Bartu Bio-Eis & Bio-Pizza",
+    "lat": 48.16079,
+    "lon": 11.58299,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/418589820",
+    "name": "Trattoria Da Bello & Bello",
+    "lat": 48.15848,
+    "lon": 11.56994,
+    "areaId": "osm:R56389"
+  },
+  {
+    "id": "node/431390559",
+    "name": "Call a Pizza",
+    "lat": 48.16669,
+    "lon": 11.59071,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/433435689",
+    "name": "Call a Pizza",
+    "lat": 48.15237,
+    "lon": 11.55584,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/433909628",
+    "name": "D’oro",
+    "lat": 48.16115,
+    "lon": 11.56291,
+    "areaId": "osm:R56389"
+  },
+  {
+    "id": "node/437545881",
+    "name": "Gioia",
+    "lat": 48.1286,
+    "lon": 11.57546,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/441178439",
+    "name": "Olympia Pizzahaus",
+    "lat": 48.18176,
+    "lon": 11.55264,
+    "areaId": "osm:R56387"
+  },
+  {
+    "id": "node/441299277",
+    "name": "Calzone Pizza",
+    "lat": 48.16337,
+    "lon": 11.57474,
+    "areaId": "osm:R56389"
+  },
+  {
+    "id": "node/441299287",
+    "name": "Da Larosa",
+    "lat": 48.16616,
+    "lon": 11.58141,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/442683434",
+    "name": "Nasir's Kitchen",
+    "lat": 48.15806,
+    "lon": 11.57546,
+    "areaId": "osm:R56389"
+  },
+  {
+    "id": "node/443340601",
+    "name": "Opera Pizza Gourmet",
+    "lat": 48.1591,
+    "lon": 11.56635,
+    "areaId": "osm:R56389"
+  },
+  {
+    "id": "node/447786263",
+    "name": "La Pizzetta",
+    "lat": 48.13609,
+    "lon": 11.57801,
+    "areaId": "osm:R56391"
+  },
+  {
+    "id": "node/452642229",
+    "name": "Pizza Studio",
+    "lat": 48.16256,
+    "lon": 11.58083,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/454571073",
+    "name": "Capri",
+    "lat": 48.16314,
+    "lon": 11.5906,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/475879738",
+    "name": "Phone Pizza",
+    "lat": 48.12013,
+    "lon": 11.57349,
+    "areaId": "osm:R56395"
+  },
+  {
+    "id": "node/492756697",
+    "name": "Pizzazza",
+    "lat": 48.15514,
+    "lon": 11.53309,
+    "areaId": "osm:R54387"
+  },
+  {
+    "id": "node/498816112",
+    "name": "Pizza da Leonardo",
+    "lat": 48.16495,
+    "lon": 11.46434,
+    "areaId": "osm:R54379"
+  },
+  {
+    "id": "node/534746421",
+    "name": "La Barca",
+    "lat": 48.14646,
+    "lon": 11.63214,
+    "areaId": "osm:R56392"
+  },
+  {
+    "id": "node/558624036",
+    "name": "San Benno",
+    "lat": 48.15095,
+    "lon": 11.55172,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/569921257",
+    "name": "American Fried Chicken",
+    "lat": 48.11819,
+    "lon": 11.51603,
+    "areaId": "osm:R54375"
+  },
+  {
+    "id": "node/606964155",
+    "name": "Ristorante Pizzeria Roma",
+    "lat": 48.15975,
+    "lon": 11.54576,
+    "areaId": "osm:R54387"
+  },
+  {
+    "id": "node/612771885",
+    "name": "Gegenüber",
+    "lat": 48.15258,
+    "lon": 11.57443,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/615651641",
+    "name": "Il Galeone",
+    "lat": 48.1527,
+    "lon": 11.61345,
+    "areaId": "osm:R56392"
+  },
+  {
+    "id": "node/632009317",
+    "name": "Taste Pizza",
+    "lat": 48.12164,
+    "lon": 11.61324,
+    "areaId": "osm:R56394"
+  },
+  {
+    "id": "node/648117699",
+    "name": "Ristorante Pizzeria Alpenhof",
+    "lat": 48.11788,
+    "lon": 11.58155,
+    "areaId": "osm:R2313918"
+  },
+  {
+    "id": "node/662525301",
+    "name": "Bello Pizza & Döner",
+    "lat": 48.19798,
+    "lon": 11.53509,
+    "areaId": "osm:R54384"
+  },
+  {
+    "id": "node/663545246",
+    "name": "Buon Gusto",
+    "lat": 48.13889,
+    "lon": 11.55043,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/678060312",
+    "name": "Avanti",
+    "lat": 48.21346,
+    "lon": 11.53973,
+    "areaId": "osm:R54384"
+  },
+  {
+    "id": "node/678070756",
+    "name": "Mama Pizza",
+    "lat": 48.15285,
+    "lon": 11.50758,
+    "areaId": "osm:R54387"
+  },
+  {
+    "id": "node/679169460",
+    "name": "Pizza La Spaghettata",
+    "lat": 48.09966,
+    "lon": 11.5293,
+    "areaId": "osm:R54373"
+  },
+  {
+    "id": "node/692759791",
+    "name": "Avanti Pizza",
+    "lat": 48.11117,
+    "lon": 11.53377,
+    "areaId": "osm:R54375"
+  },
+  {
+    "id": "node/696786235",
+    "name": "Trattoria Pizzeria Italiana",
+    "lat": 48.13255,
+    "lon": 11.66679,
+    "areaId": "osm:R52747"
+  },
+  {
+    "id": "node/699724069",
+    "name": "Tosto",
+    "lat": 48.11563,
+    "lon": 11.57973,
+    "areaId": "osm:R2313918"
+  },
+  {
+    "id": "node/703979519",
+    "name": "Pizzesco",
+    "lat": 48.13134,
+    "lon": 11.58955,
+    "areaId": "osm:R56393"
+  },
+  {
+    "id": "node/793849385",
+    "name": "Pizzburger",
+    "lat": 48.12398,
+    "lon": 11.54144,
+    "areaId": "osm:R54393"
+  },
+  {
+    "id": "node/798525437",
+    "name": "Pizzeria Mamma Mia",
+    "lat": 48.1146,
+    "lon": 11.69667,
+    "areaId": "osm:R52747"
+  },
+  {
+    "id": "node/814741869",
+    "name": "Cafe am Tierpark",
+    "lat": 48.10047,
+    "lon": 11.54478,
+    "areaId": "osm:R54373"
+  },
+  {
+    "id": "node/818966510",
+    "name": "Tonys Pizza",
+    "lat": 48.12035,
+    "lon": 11.50209,
+    "areaId": "osm:R54376"
+  },
+  {
+    "id": "node/821058046",
+    "name": "Zum Perlacher Bachgarten",
+    "lat": 48.1047,
+    "lon": 11.63348,
+    "areaId": "osm:R56397"
+  },
+  {
+    "id": "node/821544381",
+    "name": "Uptown Pizza",
+    "lat": 48.11299,
+    "lon": 11.5773,
+    "areaId": "osm:R2313918"
+  },
+  {
+    "id": "node/843257169",
+    "name": "Ciccio'S Tavernetta Italiana",
+    "lat": 48.10525,
+    "lon": 11.56244,
+    "areaId": "osm:R56395"
+  },
+  {
+    "id": "node/857743068",
+    "name": "Pizzeria Grano",
+    "lat": 48.13499,
+    "lon": 11.57385,
+    "areaId": "osm:R56391"
+  },
+  {
+    "id": "node/870845102",
+    "name": "Pizzeria Regina",
+    "lat": 48.13653,
+    "lon": 11.55607,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/903613180",
+    "name": "Ital Pizza",
+    "lat": 48.09509,
+    "lon": 11.51116,
+    "areaId": "osm:R54373"
+  },
+  {
+    "id": "node/929181227",
+    "name": "Napoli Slice",
+    "lat": 48.15204,
+    "lon": 11.57375,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/985008085",
+    "name": "La Famiglia",
+    "lat": 48.12763,
+    "lon": 11.55654,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/1006289717",
+    "name": "Bar Italia",
+    "lat": 48.1276,
+    "lon": 11.59737,
+    "areaId": "osm:R56393"
+  },
+  {
+    "id": "node/1041461428",
+    "name": "Pizza La Dispoli",
+    "lat": 48.15084,
+    "lon": 11.55593,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/1089164939",
+    "name": "Raja-India",
+    "lat": 48.12964,
+    "lon": 11.70015,
+    "areaId": "osm:R52747"
+  },
+  {
+    "id": "node/1091830599",
+    "name": "Forza Napoli",
+    "lat": 48.12677,
+    "lon": 11.55942,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/1108403240",
+    "name": "M1 Pizzeria",
+    "lat": 48.13272,
+    "lon": 11.56667,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/1142876113",
+    "name": "I Wok & La Rustica Pizza",
+    "lat": 48.18471,
+    "lon": 11.52401,
+    "areaId": "osm:R54385"
+  },
+  {
+    "id": "node/1154276771",
+    "name": "La Stella D'Oro",
+    "lat": 48.15646,
+    "lon": 11.55819,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/1190896343",
+    "name": "tutto Take Uè Pizza",
+    "lat": 48.16109,
+    "lon": 11.58868,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/1198386925",
+    "name": "Passaparola",
+    "lat": 48.12959,
+    "lon": 11.59852,
+    "areaId": "osm:R56393"
+  },
+  {
+    "id": "node/1201804326",
+    "name": "Call a Pizza",
+    "lat": 48.13487,
+    "lon": 11.53428,
+    "areaId": "osm:R54390"
+  },
+  {
+    "id": "node/1225118263",
+    "name": "Falafel Food",
+    "lat": 48.13138,
+    "lon": 11.69685,
+    "areaId": "osm:R52747"
+  },
+  {
+    "id": "node/1227190668",
+    "name": "Call a Pizza",
+    "lat": 48.20529,
+    "lon": 11.5632,
+    "areaId": "osm:R54384"
+  },
+  {
+    "id": "node/1277479819",
+    "name": "Domino's",
+    "lat": 48.20132,
+    "lon": 11.587,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/1286263623",
+    "name": "Monaco Pizza",
+    "lat": 48.1382,
+    "lon": 11.53869,
+    "areaId": "osm:R54390"
+  },
+  {
+    "id": "node/1302518798",
+    "name": "Go-Go Pizza",
+    "lat": 48.1282,
+    "lon": 11.59646,
+    "areaId": "osm:R56393"
+  },
+  {
+    "id": "node/1314738303",
+    "name": "Pizzeria & Café Flamingo",
+    "lat": 48.09916,
+    "lon": 11.5581,
+    "areaId": "osm:R56395"
+  },
+  {
+    "id": "node/1315208220",
+    "name": "La Sophia",
+    "lat": 48.12281,
+    "lon": 11.57601,
+    "areaId": "osm:R56393"
+  },
+  {
+    "id": "node/1347141646",
+    "name": "Little Italy",
+    "lat": 48.13984,
+    "lon": 11.50698,
+    "areaId": "osm:R54388"
+  },
+  {
+    "id": "node/1361799921",
+    "name": "Partenopeo",
+    "lat": 48.13581,
+    "lon": 11.60607,
+    "areaId": "osm:R56393"
+  },
+  {
+    "id": "node/1363816330",
+    "name": "Pizza Tomate",
+    "lat": 48.12632,
+    "lon": 11.59794,
+    "areaId": "osm:R56393"
+  },
+  {
+    "id": "node/1377864855",
+    "name": "Pizza Tastic",
+    "lat": 48.18633,
+    "lon": 11.57657,
+    "areaId": "osm:R56387"
+  },
+  {
+    "id": "node/1399681634",
+    "name": "Eiscafe Galleria",
+    "lat": 48.11456,
+    "lon": 11.47833,
+    "areaId": "osm:R54376"
+  },
+  {
+    "id": "node/1425553466",
+    "name": "Il Cappo",
+    "lat": 48.14647,
+    "lon": 11.46152,
+    "areaId": "osm:R54379"
+  },
+  {
+    "id": "node/1425637769",
+    "name": "Call a Pizza",
+    "lat": 48.14513,
+    "lon": 11.45886,
+    "areaId": "osm:R54379"
+  },
+  {
+    "id": "node/1427851037",
+    "name": "Pizza & Pasta Paulo",
+    "lat": 48.19223,
+    "lon": 11.5875,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/1440422524",
+    "name": "City Pizza",
+    "lat": 48.18457,
+    "lon": 11.5843,
+    "areaId": "osm:R56387"
+  },
+  {
+    "id": "node/1444923175",
+    "name": "Zio Pizza",
+    "lat": 48.11606,
+    "lon": 11.61242,
+    "areaId": "osm:R56397"
+  },
+  {
+    "id": "node/1494200093",
+    "name": "Ristorante-Pizzeria Amalfi",
+    "lat": 48.1177,
+    "lon": 11.52586,
+    "areaId": "osm:R54375"
+  },
+  {
+    "id": "node/1506604285",
+    "name": "Pizza Al Forno",
+    "lat": 48.18489,
+    "lon": 11.58427,
+    "areaId": "osm:R56387"
+  },
+  {
+    "id": "node/1517358991",
+    "name": "Casa della Pizza",
+    "lat": 48.12858,
+    "lon": 11.57218,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/1567305574",
+    "name": "Pizzamore da Giovanni",
+    "lat": 48.15124,
+    "lon": 11.56346,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/1611778571",
+    "name": "Solo Pizza",
+    "lat": 48.12574,
+    "lon": 11.58057,
+    "areaId": "osm:R56393"
+  },
+  {
+    "id": "node/1617588144",
+    "name": "Mama Pizza",
+    "lat": 48.18136,
+    "lon": 11.5846,
+    "areaId": "osm:R56387"
+  },
+  {
+    "id": "node/1645044535",
+    "name": "Pizza Hut",
+    "lat": 48.13917,
+    "lon": 11.56259,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/1647682444",
+    "name": "Fellini",
+    "lat": 48.2014,
+    "lon": 11.607,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/1669037443",
+    "name": "Il Cacciatore Osteria - Steinofen",
+    "lat": 48.09833,
+    "lon": 11.49904,
+    "areaId": "osm:R54373"
+  },
+  {
+    "id": "node/1674679536",
+    "name": "Osteria Da Massimo",
+    "lat": 48.16922,
+    "lon": 11.53295,
+    "areaId": "osm:R54385"
+  },
+  {
+    "id": "node/1692348426",
+    "name": "L´Angolo della Pizza",
+    "lat": 48.13115,
+    "lon": 11.60654,
+    "areaId": "osm:R56393"
+  },
+  {
+    "id": "node/1714857736",
+    "name": "The RIVER Restaurant & Pizzeria",
+    "lat": 48.11239,
+    "lon": 11.5043,
+    "areaId": "osm:R54375"
+  },
+  {
+    "id": "node/1732149568",
+    "name": "Toni.O",
+    "lat": 48.17449,
+    "lon": 11.58534,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/1741222723",
+    "name": "Italo Restorantino",
+    "lat": 48.1167,
+    "lon": 11.53795,
+    "areaId": "osm:R54393"
+  },
+  {
+    "id": "node/1743416674",
+    "name": "Fratima",
+    "lat": 48.14548,
+    "lon": 11.62758,
+    "areaId": "osm:R56392"
+  },
+  {
+    "id": "node/1766416528",
+    "name": "Elivaria Eatery",
+    "lat": 48.18117,
+    "lon": 11.46098,
+    "areaId": "osm:R54383"
+  },
+  {
+    "id": "node/1770341787",
+    "name": "Staro Pizza & Pasta",
+    "lat": 48.1486,
+    "lon": 11.57356,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/1781749646",
+    "name": "Pizza Busters",
+    "lat": 48.14142,
+    "lon": 11.62685,
+    "areaId": "osm:R56392"
+  },
+  {
+    "id": "node/1788536845",
+    "name": "Pizza Mondo",
+    "lat": 48.09952,
+    "lon": 11.53313,
+    "areaId": "osm:R54373"
+  },
+  {
+    "id": "node/1793487065",
+    "name": "Domino's",
+    "lat": 48.11475,
+    "lon": 11.59289,
+    "areaId": "osm:R2313918"
+  },
+  {
+    "id": "node/1813634986",
+    "name": "Papillon Holzofenpizza",
+    "lat": 48.14568,
+    "lon": 11.55955,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/1813648595",
+    "name": "Pepe Nero",
+    "lat": 48.12986,
+    "lon": 11.5697,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/1813648882",
+    "name": "L'angolino",
+    "lat": 48.13063,
+    "lon": 11.59939,
+    "areaId": "osm:R56393"
+  },
+  {
+    "id": "node/1826892222",
+    "name": "Da Maria",
+    "lat": 48.13377,
+    "lon": 11.53708,
+    "areaId": "osm:R54390"
+  },
+  {
+    "id": "node/1840355361",
+    "name": "Pizza Avanti",
+    "lat": 48.18036,
+    "lon": 11.5077,
+    "areaId": "osm:R54385"
+  },
+  {
+    "id": "node/1840432627",
+    "name": "Bürger's Moosach",
+    "lat": 48.18119,
+    "lon": 11.51,
+    "areaId": "osm:R54385"
+  },
+  {
+    "id": "node/1927068359",
+    "name": "Viva",
+    "lat": 48.14637,
+    "lon": 11.46313,
+    "areaId": "osm:R54379"
+  },
+  {
+    "id": "node/1962225140",
+    "name": "La Migliore",
+    "lat": 48.1188,
+    "lon": 11.58362,
+    "areaId": "osm:R2313918"
+  },
+  {
+    "id": "node/1973948933",
+    "name": "Pizzeria Europa",
+    "lat": 48.11937,
+    "lon": 11.54219,
+    "areaId": "osm:R54393"
+  },
+  {
+    "id": "node/1979273066",
+    "name": "Domino's",
+    "lat": 48.13147,
+    "lon": 11.61426,
+    "areaId": "osm:R56394"
+  },
+  {
+    "id": "node/2075038823",
+    "name": "Balkan Bäckerei",
+    "lat": 48.14338,
+    "lon": 11.49696,
+    "areaId": "osm:R54388"
+  },
+  {
+    "id": "node/2283339405",
+    "name": "60 seconds to napoli",
+    "lat": 48.13641,
+    "lon": 11.57184,
+    "areaId": "osm:R56391"
+  },
+  {
+    "id": "node/2292435619",
+    "name": "Rosso Pizza",
+    "lat": 48.14891,
+    "lon": 11.57739,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/2335099411",
+    "name": "Blitz City",
+    "lat": 48.13008,
+    "lon": 11.61996,
+    "areaId": "osm:R56394"
+  },
+  {
+    "id": "node/2336088851",
+    "name": "Mentor's Pizza",
+    "lat": 48.14908,
+    "lon": 11.56323,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/2337462929",
+    "name": "La Rocca",
+    "lat": 48.10045,
+    "lon": 11.54034,
+    "areaId": "osm:R54373"
+  },
+  {
+    "id": "node/2337466745",
+    "name": "Heray",
+    "lat": 48.10054,
+    "lon": 11.54074,
+    "areaId": "osm:R54373"
+  },
+  {
+    "id": "node/2338452432",
+    "name": "Big Boss",
+    "lat": 48.14533,
+    "lon": 11.47016,
+    "areaId": "osm:R54379"
+  },
+  {
+    "id": "node/2367635894",
+    "name": "Solo Italia",
+    "lat": 48.11488,
+    "lon": 11.57576,
+    "areaId": "osm:R2313918"
+  },
+  {
+    "id": "node/2382862876",
+    "name": "Bene's Kuchl",
+    "lat": 48.10212,
+    "lon": 11.56501,
+    "areaId": "osm:R56395"
+  },
+  {
+    "id": "node/2419655615",
+    "name": "Fun Pizza",
+    "lat": 48.15499,
+    "lon": 11.53339,
+    "areaId": "osm:R54387"
+  },
+  {
+    "id": "node/2482583266",
+    "name": "Münchner Pizza",
+    "lat": 48.15478,
+    "lon": 11.56155,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/2488863121",
+    "name": "Due Fratelli",
+    "lat": 48.13906,
+    "lon": 11.54716,
+    "areaId": "osm:R54390"
+  },
+  {
+    "id": "node/2529189238",
+    "name": "Café Rhino",
+    "lat": 48.09699,
+    "lon": 11.55137,
+    "areaId": "osm:R56395"
+  },
+  {
+    "id": "node/2565682804",
+    "name": "Pizza Punjabi",
+    "lat": 48.1782,
+    "lon": 11.56627,
+    "areaId": "osm:R56387"
+  },
+  {
+    "id": "node/2631021804",
+    "name": "La Caffettiera",
+    "lat": 48.12383,
+    "lon": 11.58773,
+    "areaId": "osm:R56393"
+  },
+  {
+    "id": "node/2643811321",
+    "name": "Pizza Hof Heimservice",
+    "lat": 48.20251,
+    "lon": 11.57365,
+    "areaId": "osm:R56387"
+  },
+  {
+    "id": "node/2732377608",
+    "name": "Call a Pizza",
+    "lat": 48.1762,
+    "lon": 11.52028,
+    "areaId": "osm:R54385"
+  },
+  {
+    "id": "node/2734941058",
+    "name": "Punkto",
+    "lat": 48.1315,
+    "lon": 11.56821,
+    "areaId": "osm:R56391"
+  },
+  {
+    "id": "node/2787301300",
+    "name": "Il Buco",
+    "lat": 48.15957,
+    "lon": 11.55812,
+    "areaId": "osm:R56389"
+  },
+  {
+    "id": "node/2903644301",
+    "name": "Mazagan",
+    "lat": 48.20366,
+    "lon": 11.56347,
+    "areaId": "osm:R54384"
+  },
+  {
+    "id": "node/3066468141",
+    "name": "Momento",
+    "lat": 48.12567,
+    "lon": 11.54026,
+    "areaId": "osm:R54393"
+  },
+  {
+    "id": "node/3079739825",
+    "name": "La Pizza Ricco Rossi",
+    "lat": 48.13211,
+    "lon": 11.69127,
+    "areaId": "osm:R52747"
+  },
+  {
+    "id": "node/3097868885",
+    "name": "Domino's",
+    "lat": 48.09843,
+    "lon": 11.51295,
+    "areaId": "osm:R54373"
+  },
+  {
+    "id": "node/3129793113",
+    "name": "Nu-Lounge",
+    "lat": 48.18381,
+    "lon": 11.58819,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/3181250091",
+    "name": "Pizza Verde",
+    "lat": 48.13163,
+    "lon": 11.56642,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/3184233722",
+    "name": "Calvello‘s Pizza",
+    "lat": 48.15284,
+    "lon": 11.56248,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/3190286039",
+    "name": "Pizza La Gondola",
+    "lat": 48.18305,
+    "lon": 11.56642,
+    "areaId": "osm:R56387"
+  },
+  {
+    "id": "node/3266608770",
+    "name": "Smiley's",
+    "lat": 48.13065,
+    "lon": 11.61851,
+    "areaId": "osm:R56394"
+  },
+  {
+    "id": "node/3458081604",
+    "name": "Call a Pizza",
+    "lat": 48.09807,
+    "lon": 11.50992,
+    "areaId": "osm:R54373"
+  },
+  {
+    "id": "node/3495216360",
+    "name": "ZAYA",
+    "lat": 48.11829,
+    "lon": 11.63013,
+    "areaId": "osm:R56397"
+  },
+  {
+    "id": "node/3591666887",
+    "name": "Pizziamo",
+    "lat": 48.11767,
+    "lon": 11.58241,
+    "areaId": "osm:R2313918"
+  },
+  {
+    "id": "node/3605926394",
+    "name": "Dua Pizza",
+    "lat": 48.12547,
+    "lon": 11.56113,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/3643387754",
+    "name": "Caesar",
+    "lat": 48.13794,
+    "lon": 11.54461,
+    "areaId": "osm:R54390"
+  },
+  {
+    "id": "node/3655297725",
+    "name": "King Butt",
+    "lat": 48.13791,
+    "lon": 11.54415,
+    "areaId": "osm:R54390"
+  },
+  {
+    "id": "node/3663324633",
+    "name": "Pizza Avanti",
+    "lat": 48.15352,
+    "lon": 11.53004,
+    "areaId": "osm:R54387"
+  },
+  {
+    "id": "node/3681174346",
+    "name": "ArteBianca pizza in pala",
+    "lat": 48.13923,
+    "lon": 11.51939,
+    "areaId": "osm:R54388"
+  },
+  {
+    "id": "node/3761601227",
+    "name": "Punto Gola",
+    "lat": 48.17303,
+    "lon": 11.59743,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/3790681145",
+    "name": "Jem & Flo",
+    "lat": 48.13724,
+    "lon": 11.55341,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/3819514477",
+    "name": "Kebuona La Telliana",
+    "lat": 48.13632,
+    "lon": 11.55388,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/3869464079",
+    "name": "Pizzeria Rosso Pomodoro",
+    "lat": 48.13453,
+    "lon": 11.57488,
+    "areaId": "osm:R56391"
+  },
+  {
+    "id": "node/3900500866",
+    "name": "Dal Salentino",
+    "lat": 48.21627,
+    "lon": 11.56024,
+    "areaId": "osm:R54384"
+  },
+  {
+    "id": "node/3900500869",
+    "name": "Pizza Milano",
+    "lat": 48.21258,
+    "lon": 11.55601,
+    "areaId": "osm:R54384"
+  },
+  {
+    "id": "node/3927325636",
+    "name": "Sessanta",
+    "lat": 48.1099,
+    "lon": 11.57553,
+    "areaId": "osm:R56395"
+  },
+  {
+    "id": "node/3996144061",
+    "name": "Mama Pizza",
+    "lat": 48.08431,
+    "lon": 11.49439,
+    "areaId": "osm:R54373"
+  },
+  {
+    "id": "node/4042515322",
+    "name": "Fit'Aliana",
+    "lat": 48.0903,
+    "lon": 11.50337,
+    "areaId": "osm:R54373"
+  },
+  {
+    "id": "node/4058066269",
+    "name": "Mama Pizza",
+    "lat": 48.1487,
+    "lon": 11.44219,
+    "areaId": "osm:R54382"
+  },
+  {
+    "id": "node/4236029390",
+    "name": "Pizzahaus",
+    "lat": 48.12994,
+    "lon": 11.55967,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/4266066193",
+    "name": "Mimo pizza",
+    "lat": 48.15195,
+    "lon": 11.52864,
+    "areaId": "osm:R54387"
+  },
+  {
+    "id": "node/4315501594",
+    "name": "Grazia",
+    "lat": 48.13144,
+    "lon": 11.5884,
+    "areaId": "osm:R56393"
+  },
+  {
+    "id": "node/4382568093",
+    "name": "Pizzeria Portofino",
+    "lat": 48.10524,
+    "lon": 11.59318,
+    "areaId": "osm:R2313918"
+  },
+  {
+    "id": "node/4408183417",
+    "name": "Pizza Mondo 2",
+    "lat": 48.11694,
+    "lon": 11.53037,
+    "areaId": "osm:R54375"
+  },
+  {
+    "id": "node/4417609547",
+    "name": "Mama Pizza",
+    "lat": 48.20161,
+    "lon": 11.54415,
+    "areaId": "osm:R54384"
+  },
+  {
+    "id": "node/4439211502",
+    "name": "Green Elephant",
+    "lat": 48.1165,
+    "lon": 11.50092,
+    "areaId": "osm:R54376"
+  },
+  {
+    "id": "node/4450166435",
+    "name": "Restaurant Parkclub",
+    "lat": 48.16034,
+    "lon": 11.51357,
+    "areaId": "osm:R54387"
+  },
+  {
+    "id": "node/4470479390",
+    "name": "Djudi",
+    "lat": 48.15049,
+    "lon": 11.56615,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/4471859771",
+    "name": "111 Pizzeria",
+    "lat": 48.13989,
+    "lon": 11.53291,
+    "areaId": "osm:R54390"
+  },
+  {
+    "id": "node/4504021786",
+    "name": "Locanda Re Alarico",
+    "lat": 48.10998,
+    "lon": 11.56729,
+    "areaId": "osm:R56395"
+  },
+  {
+    "id": "node/4540867502",
+    "name": "Domino's",
+    "lat": 48.12272,
+    "lon": 11.54513,
+    "areaId": "osm:R54393"
+  },
+  {
+    "id": "node/4583816273",
+    "name": "Florenz Ristorante Pizzeria",
+    "lat": 48.16275,
+    "lon": 11.54444,
+    "areaId": "osm:R54387"
+  },
+  {
+    "id": "node/4663412642",
+    "name": "Lokanta",
+    "lat": 48.11739,
+    "lon": 11.53966,
+    "areaId": "osm:R54393"
+  },
+  {
+    "id": "node/4680304396",
+    "name": "Bistro caffe - italianpizza.de",
+    "lat": 48.14325,
+    "lon": 11.42338,
+    "areaId": "osm:R54382"
+  },
+  {
+    "id": "node/4680304992",
+    "name": "Pizza la spaghettata",
+    "lat": 48.14539,
+    "lon": 11.42279,
+    "areaId": "osm:R54382"
+  },
+  {
+    "id": "node/4738142999",
+    "name": "La Calabrisella",
+    "lat": 48.1205,
+    "lon": 11.57528,
+    "areaId": "osm:R56393"
+  },
+  {
+    "id": "node/4834668044",
+    "name": "Leckero",
+    "lat": 48.11268,
+    "lon": 11.58695,
+    "areaId": "osm:R2313918"
+  },
+  {
+    "id": "node/4908441952",
+    "name": "3D Restaurant & Bar",
+    "lat": 48.14897,
+    "lon": 11.52659,
+    "areaId": "osm:R54387"
+  },
+  {
+    "id": "node/4939032421",
+    "name": "Call a Pizza",
+    "lat": 48.10891,
+    "lon": 11.53685,
+    "areaId": "osm:R54393"
+  },
+  {
+    "id": "node/4958784432",
+    "name": "Pizza & Go",
+    "lat": 48.15944,
+    "lon": 11.58499,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/4993162421",
+    "name": "Domino's",
+    "lat": 48.15023,
+    "lon": 11.54602,
+    "areaId": "osm:R54387"
+  },
+  {
+    "id": "node/5028942623",
+    "name": "Call a Pizza",
+    "lat": 48.08792,
+    "lon": 11.66861,
+    "areaId": "osm:R56397"
+  },
+  {
+    "id": "node/5056921058",
+    "name": "Amici dela Pizza",
+    "lat": 48.13116,
+    "lon": 11.56376,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/5086344122",
+    "name": "Napoli Dough",
+    "lat": 48.14294,
+    "lon": 11.55867,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/5147376647",
+    "name": "Kumpes Kebap & Pizza",
+    "lat": 48.14706,
+    "lon": 11.42186,
+    "areaId": "osm:R54382"
+  },
+  {
+    "id": "node/5174174156",
+    "name": "Call a Pizza",
+    "lat": 48.11499,
+    "lon": 11.69679,
+    "areaId": "osm:R52747"
+  },
+  {
+    "id": "node/5200101429",
+    "name": "Domino's",
+    "lat": 48.10664,
+    "lon": 11.64383,
+    "areaId": "osm:R56397"
+  },
+  {
+    "id": "node/5222333005",
+    "name": "Al Vicolo",
+    "lat": 48.18486,
+    "lon": 11.59492,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/5277877063",
+    "name": "Domino's",
+    "lat": 48.14809,
+    "lon": 11.46163,
+    "areaId": "osm:R54379"
+  },
+  {
+    "id": "node/5552132521",
+    "name": "K2 Pizzeria",
+    "lat": 48.102,
+    "lon": 11.65122,
+    "areaId": "osm:R56397"
+  },
+  {
+    "id": "node/5582526580",
+    "name": "il sogno",
+    "lat": 48.13908,
+    "lon": 11.56855,
+    "areaId": "osm:R56391"
+  },
+  {
+    "id": "node/5607068844",
+    "name": "Döner &Pizza",
+    "lat": 48.09889,
+    "lon": 11.65331,
+    "areaId": "osm:R56397"
+  },
+  {
+    "id": "node/5836897248",
+    "name": "Pizzeria Da Toto",
+    "lat": 48.14122,
+    "lon": 11.51794,
+    "areaId": "osm:R54388"
+  },
+  {
+    "id": "node/5840058628",
+    "name": "Charly Pizza",
+    "lat": 48.09537,
+    "lon": 11.58741,
+    "areaId": "osm:R56395"
+  },
+  {
+    "id": "node/5864355400",
+    "name": "Saluki",
+    "lat": 48.11838,
+    "lon": 11.55077,
+    "areaId": "osm:R54393"
+  },
+  {
+    "id": "node/5893175586",
+    "name": "Morelli La PinsaPizzeria",
+    "lat": 48.11214,
+    "lon": 11.57846,
+    "areaId": "osm:R2313918"
+  },
+  {
+    "id": "node/6025012036",
+    "name": "Napoli Slice",
+    "lat": 48.13991,
+    "lon": 11.56184,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/6027932032",
+    "name": "Pizza Burger Factory",
+    "lat": 48.14007,
+    "lon": 11.53042,
+    "areaId": "osm:R54390"
+  },
+  {
+    "id": "node/6131022523",
+    "name": "Mike's Pizza",
+    "lat": 48.08847,
+    "lon": 11.47808,
+    "areaId": "osm:R54373"
+  },
+  {
+    "id": "node/6295176089",
+    "name": "The Italian Shot",
+    "lat": 48.12928,
+    "lon": 11.56827,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/6318006790",
+    "name": "forno veloce",
+    "lat": 48.12476,
+    "lon": 11.60592,
+    "areaId": "osm:R56394"
+  },
+  {
+    "id": "node/6357102585",
+    "name": "Pizza Pilgrims",
+    "lat": 48.15904,
+    "lon": 11.58565,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/6359206411",
+    "name": "Volante",
+    "lat": 48.18057,
+    "lon": 11.51115,
+    "areaId": "osm:R54385"
+  },
+  {
+    "id": "node/6407360021",
+    "name": "Dizza",
+    "lat": 48.13227,
+    "lon": 11.50255,
+    "areaId": "osm:R54388"
+  },
+  {
+    "id": "node/6416883922",
+    "name": "Pizza Da Mili",
+    "lat": 48.13969,
+    "lon": 11.61867,
+    "areaId": "osm:R56392"
+  },
+  {
+    "id": "node/6502393704",
+    "name": "Alla Famiglia",
+    "lat": 48.15412,
+    "lon": 11.52968,
+    "areaId": "osm:R54387"
+  },
+  {
+    "id": "node/6598639457",
+    "name": "Coucou Food Market",
+    "lat": 48.14949,
+    "lon": 11.54682,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/6633264401",
+    "name": "Pizza Avanti Freimann",
+    "lat": 48.20062,
+    "lon": 11.61254,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/6637431668",
+    "name": "Pizza Napoletana",
+    "lat": 48.18445,
+    "lon": 11.56353,
+    "areaId": "osm:R56387"
+  },
+  {
+    "id": "node/6637534637",
+    "name": "Little Sicily Bar & Pizzeria",
+    "lat": 48.18347,
+    "lon": 11.56634,
+    "areaId": "osm:R56387"
+  },
+  {
+    "id": "node/6851994752",
+    "name": "Call a Pizza",
+    "lat": 48.11262,
+    "lon": 11.58782,
+    "areaId": "osm:R2313918"
+  },
+  {
+    "id": "node/6854281612",
+    "name": "Pizza Pocci",
+    "lat": 48.12539,
+    "lon": 11.5497,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/7193505885",
+    "name": "Pizzamann Schwabing",
+    "lat": 48.15514,
+    "lon": 11.58528,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/7393243997",
+    "name": "Hellbast Kebap Haus",
+    "lat": 48.14127,
+    "lon": 11.51772,
+    "areaId": "osm:R54388"
+  },
+  {
+    "id": "node/7597646020",
+    "name": "Delestan Food",
+    "lat": 48.14532,
+    "lon": 11.47097,
+    "areaId": "osm:R54379"
+  },
+  {
+    "id": "node/7650298463",
+    "name": "Da Giovanni",
+    "lat": 48.09542,
+    "lon": 11.47764,
+    "areaId": "osm:R54373"
+  },
+  {
+    "id": "node/7674576683",
+    "name": "Riviera Pizza",
+    "lat": 48.13494,
+    "lon": 11.51063,
+    "areaId": "osm:R54388"
+  },
+  {
+    "id": "node/7726142363",
+    "name": "Azzurro Pizza, Pasta & Patate",
+    "lat": 48.13962,
+    "lon": 11.41093,
+    "areaId": "osm:R54382"
+  },
+  {
+    "id": "node/7743860108",
+    "name": "PIZZALAB",
+    "lat": 48.14692,
+    "lon": 11.56966,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/7752007339",
+    "name": "Doctor Drooly",
+    "lat": 48.1284,
+    "lon": 11.55861,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/7768218985",
+    "name": "Pronto Pizza von Abbas",
+    "lat": 48.10721,
+    "lon": 11.60389,
+    "areaId": "osm:R56397"
+  },
+  {
+    "id": "node/7890902645",
+    "name": "Ciao Napoli",
+    "lat": 48.12806,
+    "lon": 11.61923,
+    "areaId": "osm:R56394"
+  },
+  {
+    "id": "node/7922109646",
+    "name": "Pizzarei",
+    "lat": 48.1382,
+    "lon": 11.57437,
+    "areaId": "osm:R56391"
+  },
+  {
+    "id": "node/8069479147",
+    "name": "Domino's",
+    "lat": 48.18127,
+    "lon": 11.51315,
+    "areaId": "osm:R54385"
+  },
+  {
+    "id": "node/8318234972",
+    "name": "Serrano Pizza",
+    "lat": 48.15336,
+    "lon": 11.57492,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/8372777639",
+    "name": "Feinkostladen und Imbisstheke",
+    "lat": 48.19842,
+    "lon": 11.60393,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/8401949417",
+    "name": "Forza Napoli",
+    "lat": 48.13453,
+    "lon": 11.59801,
+    "areaId": "osm:R56393"
+  },
+  {
+    "id": "node/8467824855",
+    "name": "Pizza Deliciosa",
+    "lat": 48.12478,
+    "lon": 11.55593,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/8589409253",
+    "name": "Pizza Verde",
+    "lat": 48.15762,
+    "lon": 11.578,
+    "areaId": "osm:R56389"
+  },
+  {
+    "id": "node/8631856196",
+    "name": "La Mia Pizza",
+    "lat": 48.12039,
+    "lon": 11.53393,
+    "areaId": "osm:R54375"
+  },
+  {
+    "id": "node/8790184321",
+    "name": "Ciao Bella",
+    "lat": 48.10086,
+    "lon": 11.64408,
+    "areaId": "osm:R56397"
+  },
+  {
+    "id": "node/9021654317",
+    "name": "Pretty Pizza",
+    "lat": 48.14983,
+    "lon": 11.57719,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/9253337970",
+    "name": "Italian Pizza",
+    "lat": 48.14313,
+    "lon": 11.42346,
+    "areaId": "osm:R54382"
+  },
+  {
+    "id": "node/9380165395",
+    "name": "papa pizza",
+    "lat": 48.09716,
+    "lon": 11.58639,
+    "areaId": "osm:R56395"
+  },
+  {
+    "id": "node/9566158380",
+    "name": "Il Vesuvio",
+    "lat": 48.18549,
+    "lon": 11.55249,
+    "areaId": "osm:R56387"
+  },
+  {
+    "id": "node/9624553194",
+    "name": "Fellas-Pizzeria",
+    "lat": 48.13613,
+    "lon": 11.54397,
+    "areaId": "osm:R54390"
+  },
+  {
+    "id": "node/9727509309",
+    "name": "Pizza Rapido",
+    "lat": 48.16598,
+    "lon": 11.56501,
+    "areaId": "osm:R56389"
+  },
+  {
+    "id": "node/10189282842",
+    "name": "Mia Calabrese Pizza",
+    "lat": 48.11872,
+    "lon": 11.58354,
+    "areaId": "osm:R2313918"
+  },
+  {
+    "id": "node/10240205909",
+    "name": "Languorino",
+    "lat": 48.18928,
+    "lon": 11.46738,
+    "areaId": "osm:R54383"
+  },
+  {
+    "id": "node/10315950222",
+    "name": "Forza Napoli",
+    "lat": 48.15993,
+    "lon": 11.57461,
+    "areaId": "osm:R56389"
+  },
+  {
+    "id": "node/10572452932",
+    "name": "Napoli Rush",
+    "lat": 48.15214,
+    "lon": 11.56102,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/10614605832",
+    "name": "Zoe's and Friends",
+    "lat": 48.16377,
+    "lon": 11.6287,
+    "areaId": "osm:R56392"
+  },
+  {
+    "id": "node/10665104378",
+    "name": "Zum Holzwurm",
+    "lat": 48.17067,
+    "lon": 11.57415,
+    "areaId": "osm:R56389"
+  },
+  {
+    "id": "node/10709793470",
+    "name": "Royal Pizzeria",
+    "lat": 48.16539,
+    "lon": 11.5738,
+    "areaId": "osm:R56389"
+  },
+  {
+    "id": "node/10756126178",
+    "name": "Machete II",
+    "lat": 48.11249,
+    "lon": 11.55149,
+    "areaId": "osm:R54393"
+  },
+  {
+    "id": "node/10759967988",
+    "name": "Pizzeria Da Vito",
+    "lat": 48.11954,
+    "lon": 11.55634,
+    "areaId": "osm:R54393"
+  },
+  {
+    "id": "node/10784307105",
+    "name": "Salento Foodtruck",
+    "lat": 48.19371,
+    "lon": 11.60028,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/10891203174",
+    "name": "Big Boss",
+    "lat": 48.09929,
+    "lon": 11.66083,
+    "areaId": "osm:R56397"
+  },
+  {
+    "id": "node/11019621318",
+    "name": "Pizza Imbiss",
+    "lat": 48.12137,
+    "lon": 11.67167,
+    "areaId": "osm:R52747"
+  },
+  {
+    "id": "node/11020303882",
+    "name": "Call a Pizza",
+    "lat": 48.15995,
+    "lon": 11.53802,
+    "areaId": "osm:R54387"
+  },
+  {
+    "id": "node/11046943193",
+    "name": "Pizza Avanti",
+    "lat": 48.17796,
+    "lon": 11.56721,
+    "areaId": "osm:R56387"
+  },
+  {
+    "id": "node/11051705826",
+    "name": "Pazza Pizza Sendling",
+    "lat": 48.12004,
+    "lon": 11.5409,
+    "areaId": "osm:R54393"
+  },
+  {
+    "id": "node/11183874841",
+    "name": "Pizzeria Lukas",
+    "lat": 48.14298,
+    "lon": 11.48958,
+    "areaId": "osm:R54388"
+  },
+  {
+    "id": "node/11267839672",
+    "name": "Proper Pizza",
+    "lat": 48.17615,
+    "lon": 11.50423,
+    "areaId": "osm:R54385"
+  },
+  {
+    "id": "node/11292973824",
+    "name": "La Fantasia",
+    "lat": 48.13508,
+    "lon": 11.60257,
+    "areaId": "osm:R56393"
+  },
+  {
+    "id": "node/11298609800",
+    "name": "SORRENTO Pizza Service",
+    "lat": 48.12898,
+    "lon": 11.57139,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/11351352615",
+    "name": "Motorwold Inn",
+    "lat": 48.19654,
+    "lon": 11.60782,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/11491284053",
+    "name": "Pizza 194",
+    "lat": 48.12244,
+    "lon": 11.66087,
+    "areaId": "osm:R52747"
+  },
+  {
+    "id": "node/11511915553",
+    "name": "D´Sallo",
+    "lat": 48.17834,
+    "lon": 11.40641,
+    "areaId": "osm:R54382"
+  },
+  {
+    "id": "node/11599304631",
+    "name": "PapaAriPizza",
+    "lat": 48.12912,
+    "lon": 11.49366,
+    "areaId": "osm:R54388"
+  },
+  {
+    "id": "node/11733914323",
+    "name": "idilio",
+    "lat": 48.10302,
+    "lon": 11.5279,
+    "areaId": "osm:R54373"
+  },
+  {
+    "id": "node/11734950675",
+    "name": "Pizzaria Murano",
+    "lat": 48.18268,
+    "lon": 11.47258,
+    "areaId": "osm:R54383"
+  },
+  {
+    "id": "node/11735001313",
+    "name": "Manzo Imbiss",
+    "lat": 48.18361,
+    "lon": 11.47891,
+    "areaId": "osm:R54383"
+  },
+  {
+    "id": "node/11851163034",
+    "name": "amicomio",
+    "lat": 48.13526,
+    "lon": 11.66097,
+    "areaId": "osm:R52747"
+  },
+  {
+    "id": "node/12328225491",
+    "name": "La Pizetta",
+    "lat": 48.13605,
+    "lon": 11.57785,
+    "areaId": "osm:R56391"
+  },
+  {
+    "id": "node/12401696301",
+    "name": "Qiu's Botanic Kitchen",
+    "lat": 48.14194,
+    "lon": 11.50901,
+    "areaId": "osm:R54388"
+  },
+  {
+    "id": "node/12492090501",
+    "name": "Mahlzeit Döner Kebab",
+    "lat": 48.15323,
+    "lon": 11.53484,
+    "areaId": "osm:R54387"
+  },
+  {
+    "id": "node/12531824272",
+    "name": "Lust auf Döner 2",
+    "lat": 48.16462,
+    "lon": 11.47021,
+    "areaId": "osm:R54379"
+  },
+  {
+    "id": "node/12655943951",
+    "name": "Dolce Vita",
+    "lat": 48.18752,
+    "lon": 11.50393,
+    "areaId": "osm:R54385"
+  },
+  {
+    "id": "node/12895074426",
+    "name": "Mama Pizza",
+    "lat": 48.11525,
+    "lon": 11.52225,
+    "areaId": "osm:R54375"
+  },
+  {
+    "id": "node/12925272514",
+    "name": "TABIE München - Neuhausen",
+    "lat": 48.14826,
+    "lon": 11.5317,
+    "areaId": "osm:R54387"
+  },
+  {
+    "id": "node/12944092973",
+    "name": "Tasty Kitchen",
+    "lat": 48.218,
+    "lon": 11.52522,
+    "areaId": "osm:R54384"
+  },
+  {
+    "id": "node/13277798223",
+    "name": "Pizza Avanti",
+    "lat": 48.124,
+    "lon": 11.56685,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/13287684514",
+    "name": "Papa John's",
+    "lat": 48.13911,
+    "lon": 11.62009,
+    "areaId": "osm:R56392"
+  },
+  {
+    "id": "node/13287743883",
+    "name": "TNT",
+    "lat": 48.14416,
+    "lon": 11.62174,
+    "areaId": "osm:R56392"
+  },
+  {
+    "id": "node/13410302701",
+    "name": "Ciao Napoli",
+    "lat": 48.13728,
+    "lon": 11.57883,
+    "areaId": "osm:R56391"
+  },
+  {
+    "id": "node/13458646122",
+    "name": "El Miro",
+    "lat": 48.12092,
+    "lon": 11.67147,
+    "areaId": "osm:R52747"
+  },
+  {
+    "id": "node/13553530537",
+    "name": "Piccolino",
+    "lat": 48.12281,
+    "lon": 11.64321,
+    "areaId": "osm:R56394"
+  },
+  {
+    "id": "node/13564403275",
+    "name": "Na'Pizza",
+    "lat": 48.13687,
+    "lon": 11.54791,
+    "areaId": "osm:R54390"
+  },
+  {
+    "id": "node/13591568411",
+    "name": "Nari Pizza Atelier",
+    "lat": 48.13094,
+    "lon": 11.57186,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/13643852133",
+    "name": "Strada del Goethe",
+    "lat": 48.16324,
+    "lon": 11.63016,
+    "areaId": "osm:R56392"
+  },
+  {
+    "id": "node/13794933872",
+    "name": "Pizza Time",
+    "lat": 48.1536,
+    "lon": 11.55436,
+    "areaId": "osm:R56388"
+  },
+  {
+    "id": "node/13841675843",
+    "name": "Watan Kabap",
+    "lat": 48.11316,
+    "lon": 11.56773,
+    "areaId": "osm:R56395"
+  },
+  {
+    "id": "node/13995200363",
+    "name": "Nino's pizza",
+    "lat": 48.12187,
+    "lon": 11.55538,
+    "areaId": "osm:R54392"
+  },
+  {
+    "id": "node/14002553101",
+    "name": "Ritter Bar",
+    "lat": 48.18559,
+    "lon": 11.45631,
+    "areaId": "osm:R54383"
+  },
+  {
+    "id": "node/14019782101",
+    "name": "Rosso Mille Miglia",
+    "lat": 48.13562,
+    "lon": 11.56897,
+    "areaId": "osm:R56391"
+  },
+  {
+    "id": "node/14077215284",
+    "name": "Papa Piezo",
+    "lat": 48.20407,
+    "lon": 11.59934,
+    "areaId": "osm:R56390"
+  },
+  {
+    "id": "node/14433723179",
+    "name": "Call a pizza",
+    "lat": 48.16652,
+    "lon": 11.65649,
+    "areaId": "osm:R56392"
+  },
+  {
+    "id": "way/61109487",
+    "name": "Pizza Avanti",
+    "lat": 48.19049,
+    "lon": 11.46379,
+    "areaId": "osm:R54383"
+  },
+  {
+    "id": "way/98875812",
+    "name": "Pizza Trento",
+    "lat": 48.10048,
+    "lon": 11.57801,
+    "areaId": "osm:R56395"
+  },
+  {
+    "id": "way/134421236",
+    "name": "Trattoria Il Contadino",
+    "lat": 48.21468,
+    "lon": 11.54442,
+    "areaId": "osm:R54384"
+  },
+  {
+    "id": "way/169051243",
+    "name": "Ristorante Pizzeria Da Antonio",
+    "lat": 48.09156,
+    "lon": 11.49026,
+    "areaId": "osm:R54373"
+  },
+  {
+    "id": "way/741685984",
+    "name": "Gans Woanders",
+    "lat": 48.11823,
+    "lon": 11.57483,
+    "areaId": "osm:R56395"
+  },
+  {
+    "id": "way/908840996",
+    "name": "Döner & Pizza Haus",
+    "lat": 48.144,
+    "lon": 11.43772,
+    "areaId": "osm:R54382"
+  },
+  {
+    "id": "way/1556053375",
+    "name": "Enrico Rossini",
+    "lat": 48.1834,
+    "lon": 11.53263,
+    "areaId": "osm:R54385"
+  }
+]

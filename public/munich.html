@@ -124,6 +124,8 @@ Promise.all([
   fetch('data/munich/places.json').then(r => r.json())
 ]).then(([areas, geo, places]) => {
   const density = a => a.stats.densityPerKm2;
+  const everyKm = a => { const x = a.stats.placeCount ? 1 / density(a) : 0; return x < 1 ? x.toFixed(2) : x.toFixed(1); };
+  const residentsPerPlace = a => a.stats.placeCount && a.stats.population ? Math.round(a.stats.population / a.stats.placeCount).toLocaleString('en-US') : null;
   const max = density(areas[0]);
   const totalPlaces = areas.reduce((s, a) => s + a.stats.placeCount, 0);
   const totalPop = areas.reduce((s, a) => s + (a.stats.population || 0), 0);
@@ -167,9 +169,10 @@ Promise.all([
       const a = byId.get(f.properties.id);
       if (!a || !a.rank) return;
       polyById.set(a.id, layer);
-      layer.bindPopup(`<b>${a.fullName}</b><br>🍕 ${density(a).toFixed(1)} places/km²<br>
-        ${a.stats.placeCount} pizzerias in ${a.stats.areaKm2} km² · pop ${a.stats.population.toLocaleString()}<br>
-        ${a.stats.per1000Residents.toFixed(2)} per 1,000 residents<br><b>Rank #${a.rank}</b>`);
+      const rpp = residentsPerPlace(a);
+      layer.bindPopup(`<b>${a.fullName}</b><br>
+        ${a.stats.placeCount ? `🍕 1 every ${everyKm(a)} km²<br>🧍 ${rpp ? `1 per ${rpp} residents` : 'residents unknown'}` : '🍕 no pizza places'}<br>
+        ${a.stats.placeCount} pizzerias in ${a.stats.areaKm2} km² · pop ${a.stats.population.toLocaleString()}<br><b>Rank #${a.rank}</b>`);
       layer.bindTooltip(`#${a.rank} ${a.name}`, { sticky: true, className: 'hood-tip' });
       layer.on('click', e => { L.DomEvent.stopPropagation(e); setActive(layer); });
       layer.on('mouseover', () => { if (activeLayer !== layer) layer.setStyle({ fillOpacity: 0.34, weight: 2 }); });
@@ -179,12 +182,13 @@ Promise.all([
 
   areas.filter(a => a.rank).forEach(a => {
     const c = color(density(a), max);
+    const rpp = residentsPerPlace(a);
     const row = document.createElement('div');
     row.className = 'row';
     row.id = 'row-' + a.id;
     row.innerHTML = `
       <div class="pos">${a.rank}</div>
-      <div class="info"><div class="n">${a.name}</div><div class="d">${a.stats.placeCount} places · ${a.stats.areaKm2} km² · ${a.stats.per1000Residents.toFixed(2)} per 1k</div></div>
+      <div class="info"><div class="n">${a.name}</div><div class="d">${a.stats.placeCount} places · ${rpp ? `1 per ${rpp} residents` : `${a.stats.areaKm2} km²`}</div></div>
       <div class="bar"><div style="width:${Math.round(density(a) / max * 100)}%;background:${c}"></div></div>
       <div class="val">${density(a).toFixed(1)}</div>`;
     row.addEventListener('click', () => {
